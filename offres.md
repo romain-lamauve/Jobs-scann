@@ -1,10 +1,10 @@
 # Offres pertinentes
 
-_Mis a jour le 2026-12-02_
+_Mis a jour le 2026-12-03_
 
-🟢 0 | 🔵 4 | ⚪ 179 | 🟣 9 | 🔴 598 | ⚫ 16
+🟢 0 | 🔵 3 | ⚪ 161 | 🟣 9 | 🔴 621 | ⚫ 16
 
-## 🔵 Postule - en attente (4)
+## 🔵 Postule - en attente (3)
 
 - `JUM-025cd239` **Jump Trading** — [Campus Quantitative Researcher (M1/M2 Intern)](https://www.jumptrading.com/hr/job?gh_jid=8059384)
   <sub>London; Paris · score 25 · vue le 2026-09-14</sub>
@@ -12,91 +12,61 @@ _Mis a jour le 2026-12-02_
   <sub>Chicago; London · score 20 · vue le 2026-09-14</sub>
 - `JUM-0a9dc47b` **Jump Trading** — [Campus Quantitative Researcher (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8010307)
   <sub>London; Amsterdam · score 17 · vue le 2026-09-14</sub>
-- `EUR-538ecf48` **Euronext** — [Quant Intern](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Quant-Intern_R28576)
-  <sub>Paris · score 11 · vue le 2026-09-14</sub>
 
-## ⚪ A traiter (60) — 119 autres sous le seuil de score 5
+## ⚪ A traiter (60) — 101 autres sous le seuil de score 5
 
+- `QUB-06dc3f4a` **Qube Research & Technologies** — [2027 - Internship, Quantitative Research and Trading](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002)
+  <sub>Aarhus, Budapest, Dubai, London, Paris, Zurich · score 25 · vue le 2026-10-05</sub>
 - `HUD-16a90135` **Hudson River Trading** — [Algorithm Development (Quant Research & Trading) Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062)
   <sub>London, United Kingdom; Singapore · score 23 · vue le 2026-11-11</sub>
+- `POI-f72c7330` **Point72** — [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002)
+  <sub>London, Paris, Hong Kong, Tokyo · score 22 · vue le 2026-09-14</sub>
 - `OPT-c86f973b` **Optiver** — [Quantitative Research Internship (2027 Start)](https://www.optiver.com/join-us/jobs/8488699002/?gh_jid=8488699002)
   <sub>Amsterdam, North Holland, Netherlands · score 20 · vue le 2026-09-14</sub>
-- `PIM-87686f0e` **PIMCO** — [2027 Summer Intern - Client Solutions & Analytics Quantitative Research Analyst (MFE), London](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/XMLNAME-2027-Summer-Intern---Client-Solutions---Analytics-Strategist--London--MBA-_R106804)
-  <sub>London, GBR · score 20 · vue le 2026-09-14</sub>
-- `GRE-41d843b8` **G-Research** — [Quant Research Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Quant-Research-Internship_R3691)
-  <sub>London, UK · score 17 · vue le 2026-09-14</sub>
-- `HIT-e888d424` **Hitachi** — [STAGE – Ingénieur Agentic AI Optimisation Trafic Ferroviaire H/F](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Agentic-AI-Optimisation-Trafic-Ferroviaire-H-F_R0153229)
-  <sub>Vélizy-Villacoublay, Île-de-France, France · score 13 · vue le 2026-11-27</sub>
+- `SCH-30090514` **Schonfeld** — [2027 PhD Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8400915)
+  <sub>London, England, United Kingdom · score 20 · vue le 2026-11-19</sub>
+- `QUB-3d1afaa8` **Qube Research & Technologies** — [2027 - Internship, Software Engineering and Quantitative Development](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002)
+  <sub>London, Paris, Wrocław, Zurich, Dubai, Amsterdam · score 16 · vue le 2026-11-16</sub>
+- `AMU-39f0360b` **Amundi** — [Stagiaire Quantitative Specialist - ETF H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117930&idOrigine=170287&LCID=1036&offerReference=2026-117930)
+  <sub>Paris · score 14 · vue le 2026-12-03</sub>
+- `CRE-bc06fbd8` **Credit Agricole CIB** — [Analyste Quantitatif - Deal Flow H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=116128&idOrigine=1533&LCID=1036&offerReference=2026-116128)
+  <sub>Montrouge · score 12 · vue le 2026-10-02</sub>
 - `CRE-450c9c32` **Credit Agricole CIB** — [Analyste Quantitatif H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117897&idOrigine=1533&LCID=1036&offerReference=2026-117897)
   <sub>Montrouge · score 12 · vue le 2026-12-02</sub>
 - `FLO-de06d62b` **Flow Traders** — [PhD Graduate Quantitative Researcher](https://job-boards.greenhouse.io/flowtraders/jobs/8266897)
   <sub>Amsterdam · score 12 · vue le 2026-09-21</sub>
-- `HIT-2720e828` **Hitachi** — [STAGE – Ingénieur Data Scientist et Simulation H/F](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Data-Scientist-et-Simulation-H-F_R0153228)
-  <sub>Vélizy-Villacoublay, Île-de-France, France · score 12 · vue le 2026-11-27</sub>
 - `IMC-a4dcf366` **IMC** — [Deep Learning Research Intern - Summer 2027 - Amsterdam](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101)
   <sub>Amsterdam, Netherlands · score 12 · vue le 2026-10-06</sub>
-- `AIR-6ac1c29b` **Air Liquide** — [Stage - Ingénieur R&D - Mécanique des Matériaux & Modélisation H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage---Ingnieur-R-D---Mcanique-des-Matriaux---Modlisation-H-F_R10104900)
-  <sub>France, Les Loges-en-Josas · score 11 · vue le 2026-11-25</sub>
-- `AIR-4dc33253` **Air Liquide** — [Stage - Optimisation du footprint de distribution des bouteilles de gaz (H/F)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage-R-D---Optimisation-du-footprint-de-distribution-des-bouteilles-de-gaz--H-F-_R10104899)
-  <sub>France, Les Loges-en-Josas · score 11 · vue le 2026-11-26</sub>
-- `AIR-11a4b2cd` **Air Liquide** — [Stage – Ingénieur R&D - Simulation de procédés d'adsorption et captage de CO2 H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage---Ingnieur-R-D---Simulation-de-procds-d-adsorption-et-captage-de-CO2-H-F_R10104901)
-  <sub>France, Les Loges-en-Josas · score 11 · vue le 2026-11-26</sub>
-- `AIR-d5d90e41` **Air Liquide** — [Stage R&D - Optimisation des tournées de livraison cryogénique H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage-R-D---Optimisation-des-tournes-de-livraison-cryognique-H-F_R10104908)
-  <sub>France, Les Loges-en-Josas · score 11 · vue le 2026-11-27</sub>
-- `AIR-209e88d4` **Airbus** — [STAGE 2027 - Ingénieur Qualité (H/F)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027---Ingnieur-Qualit--H-F-_JR10437934)
-  <sub>Paris Area · score 11 · vue le 2026-09-15</sub>
-- `AIR-339b0fc7` **Airbus** — [STAGE 2027 - Ingénieur Réseau & Développement Open-Source / SD-WAN (F/H)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027--Dveloppement-Rseau---Supervision-et-Traffic-Engineering-sur-FRR--h-f-_JR10445333)
-  <sub>Paris Area · score 11 · vue le 2026-10-29</sub>
-- `EUR-c4da209c` **Euronext** — [Quant Analyst Intern](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Quant-Analyst-Intern_R29496)
-  <sub>Paris · score 11 · vue le 2026-11-17</sub>
-- `HIT-901fb477` **Hitachi** — [STAGE – Ingénieur Data Scientist Agentic AI H/F](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Data-Scientist-Agentic-AI-H-F_R0153232)
-  <sub>Vélizy-Villacoublay, Île-de-France, France · score 11 · vue le 2026-11-27</sub>
-- `ISS-9148b980` **ISS STOXX** — [Stage - Analyste Junior - Recherche Gouvernance d'Entreprise Marchés MENA (Trilingue : Arabe, Anglais, Français)](https://issgovernance.wd1.myworkdayjobs.com/ISScareers/job/Paris-France/Stage---Analyste-Junior---Recherche-Gouvernance-d-Entreprise-Marchs-MENA--Trilingue---Arabe--Anglais--Franais-_JR_10452)
-  <sub>Paris, France · score 11 · vue le 2026-10-06</sub>
-- `ISS-1de3b5d2` **ISS STOXX** — [Stage - Recherche Gouvernance des Entreprises - Marché Français](https://issgovernance.wd1.myworkdayjobs.com/ISScareers/job/Paris-France/Stage---Recherche-Gouvernance-des-Entreprises---March-Franais_JR_10451)
-  <sub>Paris, France · score 11 · vue le 2026-10-06</sub>
-- `ROT-9f28ec92` **Rothschild & Co** — [Stage Analyste ESG Obligataire - Janvier 2027](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Analyste-ESG-Obligataire---Janvier-2027_JR016506-1)
-  <sub>Paris · score 11 · vue le 2026-09-28</sub>
+- `QUB-25626a2a` **Qube Research & Technologies** — [2027 – Internship, Infrastructure Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773447002)
+  <sub>London, Paris · score 12 · vue le 2026-12-03</sub>
 - `CRE-f5997c69` **Credit Agricole CIB** — [Assistant Projets IA & Machine Learning H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=111255&idOrigine=1533&LCID=1036&offerReference=2026-111255)
   <sub>Montrouge · score 10 · vue le 2026-10-05</sub>
 - `MIR-4b31d5c8` **Mirakl** — [Data & People analytics Intern - January 2027](https://job-boards.greenhouse.io/mirakl/jobs/6220219004)
   <sub>Paris, France · score 10 · vue le 2026-11-12</sub>
 - `MON-6f16928f` **MongoDB** — [2027 - Software Engineer Intern, Dublin - 6 Month Internship](https://www.mongodb.com/careers/job/?gh_jid=8258279)
   <sub>Dublin · score 10 · vue le 2026-10-09</sub>
-- `PIM-ac424bc7` **PIMCO** — [2027 MBA Summer Intern - Credit Research Analyst, EMEA](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/XMLNAME-2027-Summer-Intern---Credit-Research-Analyst--EMEA_R106805)
-  <sub>London, GBR · score 10 · vue le 2026-09-23</sub>
-- `AIR-56f20a95` **Air Liquide** — [Stage – Développement d’outil IA & Python pour la capture du CO2 H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage---Dveloppement-d-outil-IA---Python-pour-la-capture-du-CO2-H-F_R10105471)
-  <sub>France, Les Loges-en-Josas · score 9 · vue le 2026-11-26</sub>
-- `AIR-056df6c0` **Air Liquide** — [Stage Ingénieur Logiciel & Vision - Modernisation et IA du contrôle qualité (Go / Python / React) H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Antony/Stage-Ingnieur-Logiciel---Vision---Modernisation-et-IA-du-contrle-qualit--Go---Python---React--H-F_R10105888)
-  <sub>France, Antony · score 9 · vue le 2026-11-27</sub>
-- `AIR-8b2e55a7` **Air Liquide** — [Internship - Group Strategic Business Analysis Data & AI M/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage---Group-Strategic-Business-Analysis-Data---AI-H-F_R10105485)
-  <sub>France, Paris · score 9 · vue le 2026-11-30</sub>
 - `ALI-b600690a` **AlixPartners** — [AI & Data – Intern](https://www.alixpartners.com/careers/7537505003?gh_jid=7537505003)
   <sub>Paris · score 9 · vue le 2026-10-08</sub>
 - `AMU-93fe45a1` **Amundi** — [Stage Data Science H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=115486&idOrigine=170287&LCID=1036&offerReference=2026-115486)
   <sub>Paris · score 9 · vue le 2026-09-16</sub>
-- `GRE-5d3906d6` **G-Research** — [Machine Learning Research Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Research-Internship_R3682)
-  <sub>London, UK · score 9 · vue le 2026-09-14</sub>
 - `GRA-506dbff9` **Graphcore** — [AI Technology PhD Research Internship](https://job-boards.greenhouse.io/graphcore/jobs/8894738002)
   <sub>Bristol, UK; Cambridge, UK; London, UK · score 9 · vue le 2026-10-20</sub>
-- `AIR-4a5ff685` **Air Liquide** — [Ingénieur Biomédical - Stage (H/F)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/Ingnieur-Biomdical---Stage--H-F-_R10105915)
-  <sub>France, Bagneux · score 8 · vue le 2026-10-23</sub>
-- `AIR-f0ed457b` **Air Liquide** — [Stage- Gestion de Projet - Déploiement ERP Achats & Data H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage--Gestion-de-Projet---Dploiement-ERP-Achats---Data-H-F_R10105072)
-  <sub>France, Paris · score 8 · vue le 2026-11-24</sub>
-- `AIR-0ebbc18c` **Air Liquide** — [Stage - Real Estate Project and Data Manager H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage---Sige-social----Real-Estate-Project-and-Data-Manager-H-F_R10102488)
-  <sub>France, Paris · score 8 · vue le 2026-11-25</sub>
-- `AIR-4831c9c4` **Air Liquide** — [Stage - Ingénieur Procédés & Systèmes Cryogéniques Spatiaux (F/H)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage---Ingnieur-Procds---Systmes-Cryogniques-Spatiaux--F-H-_R10105302)
-  <sub>France, Sassenage · score 8 · vue le 2026-11-26</sub>
-- `AIR-737c4e3d` **Air Liquide** — [Stage - Analyste processus estimation & IA](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage---Analyste-processus-estimation---IA_R10105286)
-  <sub>France, Sassenage · score 8 · vue le 2026-11-26</sub>
-- `AIR-c85de6f4` **Air Liquide** — [Stage Ingénieur Contrôle Commande](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-ECHIROLLES/Stage-Ingnieur-Contrle-Commande_R10106113)
-  <sub>France, ECHIROLLES · score 8 · vue le 2026-11-30</sub>
-- `CRE-62239caa` **Credit Agricole CIB** — [Analyste Portefeuille Crédit Export H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117302&idOrigine=1533&LCID=1036&offerReference=2026-117302)
-  <sub>Montrouge · score 8 · vue le 2026-11-09</sub>
+- `PIN-e35d3ea9` **Pinterest** — [Machine Learning Intern 2027 (Zurich)](https://www.pinterestcareers.com/jobs/?gh_jid=8214757)
+  <sub>Zurich, CH · score 9 · vue le 2026-10-01</sub>
+- `PIN-88012f40` **Pinterest** — [Machine Learning Intern 2027 (Dublin)](https://www.pinterestcareers.com/jobs/?gh_jid=8244922)
+  <sub>Dublin, IE · score 9 · vue le 2026-10-05</sub>
+- `QUB-84d04b88` **Qube Research & Technologies** — [2027 Internship – Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002)
+  <sub>London, Paris, New York · score 9 · vue le 2026-10-02</sub>
+- `CRE-b16cb814` **Credit Agricole CIB** — [Business Analyst en Intelligence Artificielle H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117094&idOrigine=1533&LCID=1036&offerReference=2026-117094)
+  <sub>Montrouge · score 8 · vue le 2026-09-16</sub>
+- `CRE-a36594fa` **Credit Agricole CIB** — [Développeur C# H/F – FO Booking  Risk - Non Linear IT H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=109924&idOrigine=1533&LCID=1036&offerReference=2026-109924)
+  <sub>Montrouge · score 8 · vue le 2026-09-17</sub>
+- `CRE-5c37da71` **Credit Agricole CIB** — [Analyst - Private Equity H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=116469&idOrigine=1533&LCID=1036&offerReference=2026-116469)
+  <sub>Montrouge · score 8 · vue le 2026-10-13</sub>
 - `CRE-6a315255` **Credit Agricole CIB** — [Développeur Logiciel & Assurance Qualité H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117512&idOrigine=1533&LCID=1036&offerReference=2026-117512)
   <sub>Saint-Quentin-en-Yvelines · score 8 · vue le 2026-11-17</sub>
-- `CRE-6d67e521` **Credit Agricole CIB** — [Assistant Trader H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117265&idOrigine=1533&LCID=1036&offerReference=2026-117265)
-  <sub>Montrouge · score 8 · vue le 2026-11-24</sub>
+- `CRE-b89af6a0` **Credit Agricole CIB** — [Analyste IT Commando Fixed Income (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117508&idOrigine=1533&LCID=1036&offerReference=2026-117508)
+  <sub>Montrouge · score 8 · vue le 2026-11-17</sub>
 - `CRE-c74209b8` **Credit Agricole CIB** — [Analyste risque de crédit et de portefeuille H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117908&idOrigine=1533&LCID=1036&offerReference=2026-117908)
   <sub>Montrouge · score 8 · vue le 2026-12-02</sub>
 - `CRE-fb073c17` **Credit Agricole CIB** — [Assistant Analyste Risque de Marché et de Contrepartie H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117898&idOrigine=1533&LCID=1036&offerReference=2026-117898)
@@ -105,10 +75,6 @@ _Mis a jour le 2026-12-02_
   <sub>London · score 8 · vue le 2026-09-14</sub>
 - `GP-0bdf30e0` **G-P** — [Software Engineering Intern (6-Month Placement: January – June 2027)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003)
   <sub>Ireland (Remote-First) · score 8 · vue le 2026-11-25</sub>
-- `HIT-252b10e1` **Hitachi** — [STAGE – Ingénieur Computer Vision  H/F](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Computer-Vision--H-F_R0153230)
-  <sub>Vélizy-Villacoublay, Île-de-France, France · score 8 · vue le 2026-11-27</sub>
-- `HIT-29e6638b` **Hitachi** — [STAGE – Ingénieur IA / Computer Vision – Génération de données vidéos synthétiques H/F](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Computer-Vision-Simulation-H-F_R0153231)
-  <sub>Vélizy-Villacoublay, Île-de-France, France · score 8 · vue le 2026-11-27</sub>
 - `HUD-cf624c85` **Hudson River Trading** — [Software Engineering Internship (C++ or Python) – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083)
   <sub>Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States; Singapore · score 8 · vue le 2026-09-14</sub>
 - `HUD-f0bb1874` **Hudson River Trading** — [Data Scientist Intern - 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369)
@@ -119,12 +85,6 @@ _Mis a jour le 2026-12-02_
   <sub>London; Amsterdam · score 8 · vue le 2026-09-14</sub>
 - `MIR-faf52509` **Mirakl** — [Data & People analytics Apprentice - January 2027](https://job-boards.greenhouse.io/mirakl/jobs/4846754004)
   <sub>Paris, France · score 8 · vue le 2026-11-12</sub>
-- `ROT-a2ce9e12` **Rothschild & Co** — [Stage Analyste Banquier Conseil - Equipe Corporate Banking Paris – Juillet 2026](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Analyste-Banquier-Conseil---Equipe-Corporate-Banking-Paris---Juillet-2026_JR014867)
-  <sub>Paris · score 8 · vue le 2026-09-14</sub>
-- `ROT-784c5ab4` **Rothschild & Co** — [Stage Venture Philanthropy Analyst – R&Co4Generations – Février 2025](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Venture-Philanthropy-Analyst---R-Co4Generations---Fvrier-2025_JR012488)
-  <sub>Paris · score 8 · vue le 2026-09-14</sub>
-- `AMU-48611e01` **Amundi** — [Fund Analyst - Multi-Asset Solutions Intern M/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117086&idOrigine=170287&LCID=1036&offerReference=2026-117086)
-  <sub>Dublin · score 7 · vue le 2026-11-03</sub>
 - `CAP-17455b47` **Capgemini** — [AI Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995820101)
   <sub>United Kingdom · score 7 · vue le 2026-11-02</sub>
 - `CEL-82da90cc` **Celonis** — [Intern Technology & Management Consulting (Value Engineering)](https://job-boards.greenhouse.io/celonis/jobs/7962340003?gh_jid=7962340003)
@@ -137,6 +97,44 @@ _Mis a jour le 2026-12-02_
   <sub>Amsterdam, Netherlands · score 7 · vue le 2026-10-02</sub>
 - `DAT-40b871d8` **Databricks** — [Software Engineering Intern (2027 Start) - Berlin](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002)
   <sub>Berlin, Germany · score 7 · vue le 2026-10-02</sub>
+- `DAT-96d50aed` **Databricks** — [Software Engineering Intern (2027 Start) - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002)
+  <sub>London, United Kingdom · score 7 · vue le 2026-10-02</sub>
+- `DAT-3ae2a45e` **Datadog** — [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186)
+  <sub>Paris, France · score 7 · vue le 2026-09-14</sub>
+- `DAT-29a42ae9` **Dataiku** — [Software Engineer Intern - France, Paris](https://job-boards.greenhouse.io/dataiku/jobs/5339585004)
+  <sub>France, Paris · score 7 · vue le 2026-10-08</sub>
+- `FIG-9e8d3f0b` **Figma** — [Software Engineer Intern (London, United Kingdom) (Summer 2027)](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004)
+  <sub>London, England · score 7 · vue le 2026-09-14</sub>
+- `JOI-7e2a56b5` **Join Our Talent Community** — [2027 London Software Engineering Internship](https://job-boards.greenhouse.io/axontalentcommunity/jobs/8159006003)
+  <sub>London, England, United Kingdom · score 7 · vue le 2026-11-20</sub>
+- `JUM-94858947` **Jump Crypto** — [Campus Intern Crypto Researcher 2026 LDN](https://job-boards.greenhouse.io/jumpcrypto/jobs/7374010)
+  <sub>London · score 7 · vue le 2026-09-14</sub>
+- `JUM-3831b311` **Jump Trading** — [Campus Crypto Researcher (Intern)](https://www.jumptrading.com/hr/job?gh_jid=7362318)
+  <sub>London · score 7 · vue le 2026-09-14</sub>
+- `MAV-f38e46cd` **Maven** — [Amsterdam Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8048591)
+  <sub>Amsterdam · score 7 · vue le 2026-09-14</sub>
+- `MAV-7e7b88fd` **Maven** — [London Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7806970)
+  <sub>London · score 7 · vue le 2026-09-14</sub>
+- `MON-fd6e4318` **MongoDB** — [2027 - Summer Software Engineer Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8267099)
+  <sub>Dublin · score 7 · vue le 2026-10-23</sub>
+- `OPT-ec6ed45f` **Optiver** — [Software Engineer Internship (2027 Start)](https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002)
+  <sub>Amsterdam, North Holland, Netherlands · score 7 · vue le 2026-09-14</sub>
+- `OPT-c57f4787` **Optiver** — [Software Engineer Internship (2027 Start)](https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002)
+  <sub>London, England, United Kingdom · score 7 · vue le 2026-09-14</sub>
+- `PIN-44671979` **Pinterest** — [Software Engineering Intern 2027 (Dublin)](https://www.pinterestcareers.com/jobs/?gh_jid=8138034)
+  <sub>Dublin, IE · score 7 · vue le 2026-10-01</sub>
+- `PIN-9fc328e2` **Pinterest** — [Software Engineering Intern 2027 (Zurich)](https://www.pinterestcareers.com/jobs/?gh_jid=8214745)
+  <sub>Zurich, CH · score 7 · vue le 2026-10-01</sub>
+- `QUB-40d43319` **Qube Research & Technologies** — [2027 - Internship, Business Data Analytics](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002)
+  <sub>London · score 7 · vue le 2026-11-02</sub>
+- `ENG-49d90a57` **Engelhart** — [AI & Agentic Platform Intern (AI & software engineering sandwich placement year)](https://job-boards.greenhouse.io/engelhart/jobs/8429849)
+  <sub>London, United Kingdom · score 6 · vue le 2026-12-02</sub>
+- `FIV-965ec574` **Five Rings LLC - Careers** — [Campus Full Time 2027 - Quantitative Trader - Amsterdam](https://job-boards.greenhouse.io/fiveringsllc/jobs/5344213008)
+  <sub>Amsterdam · score 6 · vue le 2026-09-14</sub>
+- `FIV-b82dc0c0` **Five Rings LLC - Careers** — [Campus Full Time 2027 - Quantitative Trader - London](https://job-boards.greenhouse.io/fiveringsllc/jobs/5255367008)
+  <sub>London · score 6 · vue le 2026-09-14</sub>
+- `CAP-1cceecb1` **Capgemini** — [Cloud Software Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4988184101)
+  <sub>United Kingdom · score 5 · vue le 2026-10-01</sub>
 
 ## 🟣 CDI / sortie 2027 (hors stage) (9)
 
@@ -159,20 +157,16 @@ _Mis a jour le 2026-12-02_
 - `GEN-28b06312` **Geneva Trading** — [Graduate Junior Discretionary Trader - Dublin](https://job-boards.greenhouse.io/genevatrading/jobs/5235738007)
   <sub>Dublin Ireland Office · score -1 · vue le 2026-09-14</sub>
 
-## 🔴 Mort (refus, offre fermee) (598)
+## 🔴 Mort (refus, offre fermee) (621)
 
 - `QUB-55413fa5` **Qube Research & Technologies** — [2027 - Internship, Quantitative Research and Trading](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002)
   <sub>Aarhus, Budapest, Dubai, Geneva, London, Paris, Zurich · score 25 · vue le 2026-09-14 · **disparue le 2026-10-06**</sub>
-- `QUB-06dc3f4a` **Qube Research & Technologies** — [2027 - Internship, Quantitative Research and Trading](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002)
-  <sub>Aarhus, Budapest, Dubai, London, Paris, Zurich · score 25 · vue le 2026-10-05 · **disparue le 2026-11-24**</sub>
 - `HUD-a4fb59f0` **Hudson River Trading** — [Algorithm Development (Quant Research & Trading) Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062)
   <sub>London, United Kingdom; New York, NY, United States; Singapore · score 23 · vue le 2026-09-14 · **disparue le 2026-11-12**</sub>
 - `HUD-93ff605a` **Hudson River Trading** — [Algorithm Development (Quant Research & Trading) PhD Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837)
   <sub>London, United Kingdom; New York, NY, United States; Singapore · score 23 · vue le 2026-09-14</sub>
 - `WOR-e4daaf3d` **WorldQuant** — [Quantitative Research Internship 2027](https://job-boards.greenhouse.io/worldquant/jobs/4393652006)
-  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 85 j** · **disparue le 2026-09-24**</sub>
-- `POI-f72c7330` **Point72** — [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002)
-  <sub>London, Paris, Hong Kong, Tokyo · score 22 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
+  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 86 j** · **disparue le 2026-09-24**</sub>
 - `SQU-3e49c19b` **Squarepoint Capital** — [Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853)
   <sub>London, Paris, New York, Singapore, Hong Kong · score 22 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `ENG-8a72be13` **Engelhart** — [Weather Quantitative Research Internship Programme](https://job-boards.greenhouse.io/engelhart/jobs/8191899)
@@ -189,18 +183,20 @@ _Mis a jour le 2026-12-02_
   <sub>LONDON, LONDON, United Kingdom · score 20 · vue le 2026-09-22 · **disparue le 2026-09-23**</sub>
 - `JPM-68b4ad44` **JPMorgan Chase quant** — [2027 Quantitative Research Markets Associate Program – Off-Cycle Internship – London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775780)
   <sub>LONDON, LONDON, United Kingdom · score 20 · vue le 2026-11-13 · **disparue le 2026-11-18**</sub>
+- `PIM-87686f0e` **PIMCO** — [2027 Summer Intern - Client Solutions & Analytics Quantitative Research Analyst (MFE), London](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/XMLNAME-2027-Summer-Intern---Client-Solutions---Analytics-Strategist--London--MBA-_R106804)
+  <sub>London, GBR · score 20 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
 - `QUB-d4884004` **Qube Research & Technologies** — [Quantitative Researcher – PhD & Postdoc Opportunities](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8154555002)
-  <sub>London, Paris, Zurich · score 20 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
+  <sub>London, Paris, Zurich · score 20 · vue le 2026-09-14</sub>
 - `SCH-37a288e0` **Schonfeld** — [2027 DMFI Quant Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8187178)
   <sub>London, England, United Kingdom · score 20 · vue le 2026-09-14 · **disparue le 2026-10-27**</sub>
-- `SCH-30090514` **Schonfeld** — [2027 PhD Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8400915)
-  <sub>London, England, United Kingdom · score 20 · vue le 2026-11-19 · **disparue le 2026-11-24**</sub>
 - `TOW-4a9c9425` **Tower Research Capital** — [Quantitative Research Internship - 6 Months, Central Execution Research](https://www.tower-research.com/open-positions/?gh_jid=8113986)
   <sub>London · score 20 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `VIR-368fd80f` **Virtu Financial** — [2027 Internship - Quantitative Researcher (Master or PhD)](https://job-boards.greenhouse.io/virtu/jobs/8631180002)
   <sub>Dublin, Ireland · score 20 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `DRW-060ce07d` **DRW** — [Quantitative Research Intern](https://job-boards.greenhouse.io/drweng/jobs/7957756)
   <sub>London · score 17 · vue le 2026-09-14</sub>
+- `GRE-41d843b8` **G-Research** — [Quant Research Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Quant-Research-Internship_R3691)
+  <sub>London, UK · score 17 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
 - `GSA-682a4dd5` **GSA Capital** — [Quantitative Researcher - Intern](https://job-boards.greenhouse.io/gsacapital/jobs/8570661002)
   <sub>London, New York · score 17 · vue le 2026-09-14</sub>
 - `MAN-e6c42b92` **Man Group** — [Quant Researcher Internship](https://job-boards.eu.greenhouse.io/mangroup/jobs/4969142101)
@@ -213,8 +209,6 @@ _Mis a jour le 2026-12-02_
   <sub>London, Paris, Wrocław, Zurich, Dubai, Aarhus · score 16 · vue le 2026-09-29 · **disparue le 2026-10-06**</sub>
 - `QUB-b2e831dc` **Qube Research & Technologies** — [2027 - Internship, Software Engineering and Quantitative Development](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002)
   <sub>London, Paris, Wrocław, Zurich, Dubai, Aarhus, Amsterdam · score 16 · vue le 2026-10-05 · **disparue le 2026-11-17**</sub>
-- `QUB-3d1afaa8` **Qube Research & Technologies** — [2027 - Internship, Software Engineering and Quantitative Development](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002)
-  <sub>London, Paris, Wrocław, Zurich, Dubai, Amsterdam · score 16 · vue le 2026-11-16 · **disparue le 2026-11-24**</sub>
 - `MIR-ae779455` **Mirakl - Labs** — [AI research intern - H1 2027](https://job-boards.greenhouse.io/mirakllabs/jobs/5364590004)
   <sub>Paris, France · score 15 · vue le 2026-10-16 · **disparue le 2026-11-18**</sub>
 - `NVI-32fadf67` **NVIDIA** — [Software Engineering Intern, Developer Tools - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/France-Courbevoie/Software-Engineering-Intern--Developer-Tools---2027_JR2028209)
@@ -235,6 +229,8 @@ _Mis a jour le 2026-12-02_
   <sub>Paris Area · score 13 · vue le 2026-10-09 · **disparue le 2026-11-11**</sub>
 - `CRE-bbb406d6` **Credit Agricole CIB** — [Analyste Quantitatif Python H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=116365&idOrigine=1533&LCID=1036&offerReference=2026-116365)
   <sub>Montrouge · score 13 · vue le 2026-10-09 · **disparue le 2026-10-20**</sub>
+- `HIT-e888d424` **Hitachi** — [STAGE – Ingénieur Agentic AI Optimisation Trafic Ferroviaire H/F](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Agentic-AI-Optimisation-Trafic-Ferroviaire-H-F_R0153229)
+  <sub>Vélizy-Villacoublay, Île-de-France, France · score 13 · vue le 2026-11-27 · **disparue le 2026-12-03**</sub>
 - `POI-0d46a4f0` **Point72** — [Quantitative Software Developer Intern](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002)
   <sub>New York, London, or Paris · score 13 · vue le 2026-09-14 · **disparue le 2026-10-27**</sub>
 - `AIR-d51fc290` **Airbus** — [STAGE 2027 - Data Scientist IA et fouille de données - Information Warfare(f/h)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027---Data-Scientist-IA-et-fouille-de-donnes---Information-Warfare-f-h-_JR10444421)
@@ -247,8 +243,8 @@ _Mis a jour le 2026-12-02_
   <sub>Paris · score 12 · vue le 2026-10-19 · **disparue le 2026-10-29**</sub>
 - `AMU-63137455` **Amundi** — [Stage - Ingénierie quantitative - produit structurés cross assets H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117795&idOrigine=170287&LCID=1036&offerReference=2026-117795)
   <sub>Paris · score 12 · vue le 2026-11-25 · **disparue le 2026-12-01**</sub>
-- `CRE-bc06fbd8` **Credit Agricole CIB** — [Analyste Quantitatif - Deal Flow H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=116128&idOrigine=1533&LCID=1036&offerReference=2026-116128)
-  <sub>Montrouge · score 12 · vue le 2026-10-02 · **disparue le 2026-12-02**</sub>
+- `HIT-2720e828` **Hitachi** — [STAGE – Ingénieur Data Scientist et Simulation H/F](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Data-Scientist-et-Simulation-H-F_R0153228)
+  <sub>Vélizy-Villacoublay, Île-de-France, France · score 12 · vue le 2026-11-27 · **disparue le 2026-12-03**</sub>
 - `IMC-999f64cf` **IMC** — [Graduate Quantitative Researcher](https://job-boards.eu.greenhouse.io/imc/jobs/4939821101)
   <sub>Amsterdam, Netherlands · score 12 · vue le 2026-10-05 · **disparue le 2026-11-19**</sub>
 - `JPM-6c771906` **JPMorgan Chase** — [2027 AI Research Associate Program - Internship](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800615)
@@ -275,8 +271,18 @@ _Mis a jour le 2026-12-02_
   <sub>France, Chalon-Sur-Saône · score 11 · vue le 2026-11-05 · **disparue le 2026-11-17**</sub>
 - `AIR-d868a4fe` **Air Liquide** — [Stage - R&D - Oxycombustion à l’hydrogène : Caractérisation expérimentale et modélisation numérique d’un brûleur](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage---R-D---Oxycombustion--l-hydrogne---Caractrisation-exprimentale-et-modlisation-numrique-d-un-brleur_R10103570)
   <sub>France, Les Loges-en-Josas · score 11 · vue le 2026-11-06 · **disparue le 2026-11-17**</sub>
+- `AIR-6ac1c29b` **Air Liquide** — [Stage - Ingénieur R&D - Mécanique des Matériaux & Modélisation H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage---Ingnieur-R-D---Mcanique-des-Matriaux---Modlisation-H-F_R10104900)
+  <sub>France, Les Loges-en-Josas · score 11 · vue le 2026-11-25 · **disparue le 2026-12-03**</sub>
+- `AIR-4dc33253` **Air Liquide** — [Stage - Optimisation du footprint de distribution des bouteilles de gaz (H/F)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage-R-D---Optimisation-du-footprint-de-distribution-des-bouteilles-de-gaz--H-F-_R10104899)
+  <sub>France, Les Loges-en-Josas · score 11 · vue le 2026-11-26 · **disparue le 2026-12-03**</sub>
+- `AIR-11a4b2cd` **Air Liquide** — [Stage – Ingénieur R&D - Simulation de procédés d'adsorption et captage de CO2 H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage---Ingnieur-R-D---Simulation-de-procds-d-adsorption-et-captage-de-CO2-H-F_R10104901)
+  <sub>France, Les Loges-en-Josas · score 11 · vue le 2026-11-26 · **disparue le 2026-12-03**</sub>
+- `AIR-d5d90e41` **Air Liquide** — [Stage R&D - Optimisation des tournées de livraison cryogénique H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage-R-D---Optimisation-des-tournes-de-livraison-cryognique-H-F_R10104908)
+  <sub>France, Les Loges-en-Josas · score 11 · vue le 2026-11-27 · **disparue le 2026-12-03**</sub>
 - `AIR-387fc6f7` **Airbus** — [STAGE 2027 - Chef de Projet Data & Innovation (h/f)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027---Chef-de-Projet-Data---Innovation--h-f-_JR10435374)
   <sub>Paris Area · score 11 · vue le 2026-09-15 · **disparue le 2026-09-17**</sub>
+- `AIR-209e88d4` **Airbus** — [STAGE 2027 - Ingénieur Qualité (H/F)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027---Ingnieur-Qualit--H-F-_JR10437934)
+  <sub>Paris Area · score 11 · vue le 2026-09-15 · **disparue le 2026-12-03**</sub>
 - `AIR-8c1828a4` **Airbus** — [STAGE 2027 - Engineering Project Manager Officer (h/f)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027---Engineering-Project-Manager-Officer--h-f-_JR10432600)
   <sub>Paris Area · score 11 · vue le 2026-09-16 · **disparue le 2026-11-13**</sub>
 - `AIR-b40f8c5e` **Airbus** — [STAGE 2027 - Ingénieur(e) Matériaux & Procédés - Qualification de Revêtements organiques (h/f)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027---Ingnieur-e--Matriaux---Procds---Qualification-de-Revtements-organiques--h-f-_JR10438022)
@@ -309,6 +315,8 @@ _Mis a jour le 2026-12-02_
   <sub>Paris Area · score 11 · vue le 2026-10-28 · **disparue le 2026-10-29**</sub>
 - `AIR-bfe75fa1` **Airbus** — [STAGE 2027 Archtecte Data en intelligence Multi sources (F/H)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027-Archtecte-Data-en-intelligence-Multi-sources--F-H-_JR10440064)
   <sub>Paris Area · score 11 · vue le 2026-10-28 · **disparue le 2026-10-30**</sub>
+- `AIR-339b0fc7` **Airbus** — [STAGE 2027 - Ingénieur Réseau & Développement Open-Source / SD-WAN (F/H)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027--Dveloppement-Rseau---Supervision-et-Traffic-Engineering-sur-FRR--h-f-_JR10445333)
+  <sub>Paris Area · score 11 · vue le 2026-10-29 · **disparue le 2026-12-03**</sub>
 - `AMU-54291bb2` **Amundi** — [Stage - Analyste Recherche Business Intelligence H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=116190&idOrigine=170287&LCID=1036&offerReference=2026-116190)
   <sub>Paris 75015 · score 11 · vue le 2026-10-06 · **disparue le 2026-10-13**</sub>
 - `AMU-94111964` **Amundi** — [Stagiaire - Data Science & IA H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=113923&idOrigine=170287&LCID=1036&offerReference=2026-113923)
@@ -317,8 +325,20 @@ _Mis a jour le 2026-12-02_
   <sub>London, Greater London · score 11 · vue le 2026-09-15 · **disparue le 2026-10-30**</sub>
 - `CRE-d5213d68` **Credit Agricole CIB** — [Data Scientist - AI engineer H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=116835&idOrigine=1533&LCID=1036&offerReference=2026-116835)
   <sub>Montrouge · score 11 · vue le 2026-10-23 · **disparue le 2026-10-26**</sub>
+- `EUR-538ecf48` **Euronext** — [Quant Intern](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Quant-Intern_R28576)
+  <sub>Paris · score 11 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
+- `EUR-c4da209c` **Euronext** — [Quant Analyst Intern](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Quant-Analyst-Intern_R29496)
+  <sub>Paris · score 11 · vue le 2026-11-17 · **disparue le 2026-12-03**</sub>
+- `HIT-901fb477` **Hitachi** — [STAGE – Ingénieur Data Scientist Agentic AI H/F](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Data-Scientist-Agentic-AI-H-F_R0153232)
+  <sub>Vélizy-Villacoublay, Île-de-France, France · score 11 · vue le 2026-11-27 · **disparue le 2026-12-03**</sub>
+- `ISS-9148b980` **ISS STOXX** — [Stage - Analyste Junior - Recherche Gouvernance d'Entreprise Marchés MENA (Trilingue : Arabe, Anglais, Français)](https://issgovernance.wd1.myworkdayjobs.com/ISScareers/job/Paris-France/Stage---Analyste-Junior---Recherche-Gouvernance-d-Entreprise-Marchs-MENA--Trilingue---Arabe--Anglais--Franais-_JR_10452)
+  <sub>Paris, France · score 11 · vue le 2026-10-06 · **disparue le 2026-12-03**</sub>
+- `ISS-1de3b5d2` **ISS STOXX** — [Stage - Recherche Gouvernance des Entreprises - Marché Français](https://issgovernance.wd1.myworkdayjobs.com/ISScareers/job/Paris-France/Stage---Recherche-Gouvernance-des-Entreprises---March-Franais_JR_10451)
+  <sub>Paris, France · score 11 · vue le 2026-10-06 · **disparue le 2026-12-03**</sub>
 - `OPT-f30ccbb5` **Optiver** — [Quantitative Trading Internship (2027 Start)](https://www.optiver.com/join-us/jobs/8488701002/?gh_jid=8488701002)
   <sub>Amsterdam, North Holland, Netherlands · score 11 · vue le 2026-09-14 · **disparue le 2026-11-03**</sub>
+- `ROT-9f28ec92` **Rothschild & Co** — [Stage Analyste ESG Obligataire - Janvier 2027](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Analyste-ESG-Obligataire---Janvier-2027_JR016506-1)
+  <sub>Paris · score 11 · vue le 2026-09-28 · **disparue le 2026-12-03**</sub>
 - `SCH-bde6655d` **Schonfeld** — [2027 DMFI Quant Developer Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8207942)
   <sub>London, England, United Kingdom · score 11 · vue le 2026-09-16 · **disparue le 2026-10-23**</sub>
 - `SHI-a871e0bd` **Shift Technology** — [Data Scientist Internship (November, 6 months)](https://job-boards.greenhouse.io/shifttechnology/jobs/8005395003)
@@ -357,6 +377,8 @@ _Mis a jour le 2026-12-02_
   <sub>Switzerland, Zurich · score 10 · vue le 2026-10-26 · **disparue le 2026-10-29**</sub>
 - `NVI-4c8dbe12` **NVIDIA** — [Software Engineering Intern, Physics Simulation - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Software-Engineering-Intern--Physics-Simulation---2027_JR2029066)
   <sub>Switzerland, Zurich · score 10 · vue le 2026-11-05 · **disparue le 2026-11-11**</sub>
+- `PIM-ac424bc7` **PIMCO** — [2027 MBA Summer Intern - Credit Research Analyst, EMEA](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/XMLNAME-2027-Summer-Intern---Credit-Research-Analyst--EMEA_R106805)
+  <sub>London, GBR · score 10 · vue le 2026-09-23 · **disparue le 2026-12-03**</sub>
 - `SHI-864f8411` **Shift Technology** — [Full stack Engineer Intern (6 months)](https://job-boards.greenhouse.io/shifttechnology/jobs/8014470003)
   <sub>France - Paris · score 10 · vue le 2026-10-07 · **disparue le 2026-10-26**</sub>
 - `TOG-d10c1368` **Together AI** — [Research Intern, Model Shaping (Summer 2027)](https://job-boards.greenhouse.io/togetherai/jobs/5238466007)
@@ -365,6 +387,12 @@ _Mis a jour le 2026-12-02_
   <sub>San Francisco, Amsterdam · score 10 · vue le 2026-09-18 · **disparue le 2026-11-09**</sub>
 - `AIR-3ed72c2e` **Air Liquide** — [INTERNSHIP - HEAD OFFICE - DATA & AI SPECIALIST IN PROCUREMENT M/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/INTERNSHIP---HEAD-OFFICE---DATA---AI-SPECIALIST-IN-PROCUREMENT-M-F_R10102436)
   <sub>France, Paris · score 9 · vue le 2026-10-14 · **disparue le 2026-10-26**</sub>
+- `AIR-56f20a95` **Air Liquide** — [Stage – Développement d’outil IA & Python pour la capture du CO2 H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage---Dveloppement-d-outil-IA---Python-pour-la-capture-du-CO2-H-F_R10105471)
+  <sub>France, Les Loges-en-Josas · score 9 · vue le 2026-11-26 · **disparue le 2026-12-03**</sub>
+- `AIR-056df6c0` **Air Liquide** — [Stage Ingénieur Logiciel & Vision - Modernisation et IA du contrôle qualité (Go / Python / React) H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Antony/Stage-Ingnieur-Logiciel---Vision---Modernisation-et-IA-du-contrle-qualit--Go---Python---React--H-F_R10105888)
+  <sub>France, Antony · score 9 · vue le 2026-11-27 · **disparue le 2026-12-03**</sub>
+- `AIR-8b2e55a7` **Air Liquide** — [Internship - Group Strategic Business Analysis Data & AI M/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage---Group-Strategic-Business-Analysis-Data---AI-H-F_R10105485)
+  <sub>France, Paris · score 9 · vue le 2026-11-30 · **disparue le 2026-12-03**</sub>
 - `AIR-ca6d0d0f` **Airbus** — [STAGE 2027 Recherches documentaires sur le web (h/f) »](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027-Recherches-documentaires-sur-le-web--h-f---_JR10445233)
   <sub>Paris Area · score 9 · vue le 2026-10-07 · **disparue le 2026-10-09**</sub>
 - `AIR-ea1a82af` **Airbus** — [STAGE 2027 Recherches documentaires sur le web / production d'OSINT (h/f) »](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027-Recherches-documentaires-sur-le-web--h-f---_JR10445233)
@@ -383,6 +411,8 @@ _Mis a jour le 2026-12-02_
   <sub>Berlin, Germany; Grenoble, France · score 9 · vue le 2026-09-14 · **disparue le 2026-09-21**</sub>
 - `EUR-82707ff0` **Euronext** — [AI Engineering Intern](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/AI-Engineering-Intern_R28219)
   <sub>Paris · score 9 · vue le 2026-09-14 · **disparue le 2026-10-06**</sub>
+- `GRE-5d3906d6` **G-Research** — [Machine Learning Research Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Research-Internship_R3682)
+  <sub>London, UK · score 9 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
 - `JPM-7934f0be` **JPMorgan Chase** — [2027 Machine Learning Center of Excellence (NLP) - Internship](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806793)
   <sub>LONDON, United Kingdom · score 9 · vue le 2026-11-05 · **disparue le 2026-11-09**</sub>
 - `JPM-0bac3c6c` **JPMorgan Chase intern** — [2027 Machine Learning Center of Excellence (NLP) - Internship](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806793)
@@ -391,14 +421,8 @@ _Mis a jour le 2026-12-02_
   <sub>LONDON, United Kingdom · score 9 · vue le 2026-11-05 · **disparue le 2026-11-09**</sub>
 - `JUM-4a768b71` **Jump Trading** — [Campus ML Research Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=7977145)
   <sub>London · score 9 · vue le 2026-09-14 · **disparue le 2026-10-30**</sub>
-- `PIN-e35d3ea9` **Pinterest** — [Machine Learning Intern 2027 (Zurich)](https://www.pinterestcareers.com/jobs/?gh_jid=8214757)
-  <sub>Zurich, CH · score 9 · vue le 2026-10-01 · **disparue le 2026-11-24**</sub>
-- `PIN-88012f40` **Pinterest** — [Machine Learning Intern 2027 (Dublin)](https://www.pinterestcareers.com/jobs/?gh_jid=8244922)
-  <sub>Dublin, IE · score 9 · vue le 2026-10-05 · **disparue le 2026-11-24**</sub>
 - `QUB-bccd7807` **Qube Research & Technologies** — [2027 Internship – Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002)
   <sub>London, Paris · score 9 · vue le 2026-09-14 · **disparue le 2026-10-02**</sub>
-- `QUB-84d04b88` **Qube Research & Technologies** — [2027 Internship – Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002)
-  <sub>London, Paris, New York · score 9 · vue le 2026-10-02 · **disparue le 2026-11-24**</sub>
 - `THO-ae774715` **Thomson Reuters** — [Research Scientist Intern](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Research-Scientist-Intern_JREQ205119)
   <sub>lieu non precise · score 9 · vue le 2026-11-05 · **disparue le 2026-11-11**</sub>
 - `TOW-7ac2ad05` **Tower Research Capital** — [Quantitative Trader/Researcher Graduate Programme 2027](https://www.tower-research.com/open-positions/?gh_jid=8037824)
@@ -425,6 +449,8 @@ _Mis a jour le 2026-12-02_
   <sub>France, Castres · score 8 · vue le 2026-10-19 · **disparue le 2026-10-29**</sub>
 - `AIR-7ef7c173` **Air Liquide** — [Seppic - Stage - Ingénieur.e immunologie / vaccinologie](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Castres/Seppic---Stage---Ingnieure-immunologie---vaccinologie_R10103385)
   <sub>France, Castres · score 8 · vue le 2026-10-20 · **disparue le 2026-10-30**</sub>
+- `AIR-4a5ff685` **Air Liquide** — [Ingénieur Biomédical - Stage (H/F)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/Ingnieur-Biomdical---Stage--H-F-_R10105915)
+  <sub>France, Bagneux · score 8 · vue le 2026-10-23 · **disparue le 2026-12-03**</sub>
 - `AIR-f32cb7a9` **Air Liquide** — [Stage - Ingénieur(e) Développement Logiciel Embarqué / Conception d'un pipeline pour L’IA embarquée (NPU) H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Antony/Stage---Ingnieur-e--Dveloppement-Logiciel-Embarqu---Conception-d-un-pipeline-pour-L-IA-embarque--NPU--H-F_R10103863)
   <sub>France, Antony · score 8 · vue le 2026-10-28 · **disparue le 2026-11-05**</sub>
 - `AIR-b0556730` **Air Liquide** — [STAGE - Assistant(e) Ingénieur / Technicien – Mise à jour des Procédures d'Exploitation et de Maintenance](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Crolles/STAGE---Assistant-e--Ingnieur---Technicien---Mise--jour-des-Procdures-d-Exploitation-et-de-Maintenance_R10104339)
@@ -447,6 +473,16 @@ _Mis a jour le 2026-12-02_
   <sub>France, Chalon-Sur-Saône · score 8 · vue le 2026-11-13 · **disparue le 2026-11-25**</sub>
 - `AIR-1ca7e883` **Air Liquide** — [Stage - Ingénieur Méthodes & Industrialisation H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage---Ingnieur-Mthodes---Industrialisation---Scurisation-des-moyens-de-propret_R10104800)
   <sub>France, Sassenage · score 8 · vue le 2026-11-24 · **disparue le 2026-12-02**</sub>
+- `AIR-f0ed457b` **Air Liquide** — [Stage- Gestion de Projet - Déploiement ERP Achats & Data H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage--Gestion-de-Projet---Dploiement-ERP-Achats---Data-H-F_R10105072)
+  <sub>France, Paris · score 8 · vue le 2026-11-24 · **disparue le 2026-12-03**</sub>
+- `AIR-0ebbc18c` **Air Liquide** — [Stage - Real Estate Project and Data Manager H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage---Sige-social----Real-Estate-Project-and-Data-Manager-H-F_R10102488)
+  <sub>France, Paris · score 8 · vue le 2026-11-25 · **disparue le 2026-12-03**</sub>
+- `AIR-4831c9c4` **Air Liquide** — [Stage - Ingénieur Procédés & Systèmes Cryogéniques Spatiaux (F/H)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage---Ingnieur-Procds---Systmes-Cryogniques-Spatiaux--F-H-_R10105302)
+  <sub>France, Sassenage · score 8 · vue le 2026-11-26 · **disparue le 2026-12-03**</sub>
+- `AIR-737c4e3d` **Air Liquide** — [Stage - Analyste processus estimation & IA](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage---Analyste-processus-estimation---IA_R10105286)
+  <sub>France, Sassenage · score 8 · vue le 2026-11-26 · **disparue le 2026-12-03**</sub>
+- `AIR-c85de6f4` **Air Liquide** — [Stage Ingénieur Contrôle Commande](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-ECHIROLLES/Stage-Ingnieur-Contrle-Commande_R10106113)
+  <sub>France, ECHIROLLES · score 8 · vue le 2026-11-30 · **disparue le 2026-12-03**</sub>
 - `AIR-145362a8` **Airbus** — [STAGE 2026/7 - Data Engineer en analyse et exploitation de données sources ouvertes (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2026-7---Data-Engineer-en-analyse-et-exploitation-de-donnes-sources-ouvertes--ALL-GENDER-_JR10439257)
   <sub>Paris Area · score 8 · vue le 2026-09-21 · **disparue le 2026-09-22**</sub>
 - `AMU-d527f8b5` **Amundi** — [Stage - DEVELOPPEUR FULL-STACK H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=115547&idOrigine=170287&LCID=1036&offerReference=2026-115547)
@@ -501,14 +537,10 @@ _Mis a jour le 2026-12-02_
   <sub>London  United Kingdom · score 8 · vue le 2026-10-09 · **disparue le 2026-10-13**</sub>
 - `CRE-f2e113f9` **Credit Agricole CIB** — [Data & Reporting Analyst H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=115082&idOrigine=1533&LCID=1036&offerReference=2026-115082)
   <sub>Montrouge · score 8 · vue le 2026-09-16 · **disparue le 2026-11-25**</sub>
-- `CRE-b16cb814` **Credit Agricole CIB** — [Business Analyst en Intelligence Artificielle H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117094&idOrigine=1533&LCID=1036&offerReference=2026-117094)
-  <sub>Montrouge · score 8 · vue le 2026-09-16 · **disparue le 2026-11-05**</sub>
 - `CRE-43df1470` **Credit Agricole CIB** — [Analyste crédit H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=115627&idOrigine=1533&LCID=1036&offerReference=2026-115627)
   <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-09-29**</sub>
 - `CRE-53ce9635` **Credit Agricole CIB** — [Analyste Risque de Crédit - Financement de Projets Renouvelables & Infrastructures H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=115622&idOrigine=1533&LCID=1036&offerReference=2026-115622)
   <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-09-29**</sub>
-- `CRE-a36594fa` **Credit Agricole CIB** — [Développeur C# H/F – FO Booking  Risk - Non Linear IT H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=109924&idOrigine=1533&LCID=1036&offerReference=2026-109924)
-  <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-11-18**</sub>
 - `CRE-a6803d7c` **Credit Agricole CIB** — [Développeur(euse) C# H/F – FO Booking  Risk - Non Linear IT H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=108774&idOrigine=1533&LCID=1036&offerReference=2026-108774)
   <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-10-16**</sub>
 - `CRE-53c49a6c` **Credit Agricole CIB** — [Analyste Risques ESG - Capital Naturel H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=115643&idOrigine=1533&LCID=1036&offerReference=2026-115643)
@@ -569,8 +601,6 @@ _Mis a jour le 2026-12-02_
   <sub>Montrouge · score 8 · vue le 2026-10-13 · **disparue le 2026-11-05**</sub>
 - `CRE-7898de75` **Credit Agricole CIB** — [Data Analyst H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=116742&idOrigine=1533&LCID=1036&offerReference=2026-116742)
   <sub>Montrouge · score 8 · vue le 2026-10-13 · **disparue le 2026-11-18**</sub>
-- `CRE-5c37da71` **Credit Agricole CIB** — [Analyst - Private Equity H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=116469&idOrigine=1533&LCID=1036&offerReference=2026-116469)
-  <sub>Montrouge · score 8 · vue le 2026-10-13 · **disparue le 2026-10-26**</sub>
 - `CRE-2956e8c2` **Credit Agricole CIB** — [Business Manager - Global Market Trading H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117459&idOrigine=1533&LCID=1036&offerReference=2026-117459)
   <sub>Montrouge · score 8 · vue le 2026-10-14 · **disparue le 2026-11-20**</sub>
 - `CRE-a36cfb50` **Credit Agricole CIB** — [Développeur(euse) Risque de Contrepartie Front-Office  H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=116540&idOrigine=1533&LCID=1036&offerReference=2026-116540)
@@ -601,14 +631,14 @@ _Mis a jour le 2026-12-02_
   <sub>Montrouge · score 8 · vue le 2026-11-02 · **disparue le 2026-12-01**</sub>
 - `CRE-1e792d97` **Credit Agricole CIB** — [Assistant analyste stratégie crédit H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117210&idOrigine=1533&LCID=1036&offerReference=2026-117210)
   <sub>Montrouge · score 8 · vue le 2026-11-05 · **disparue le 2026-11-09**</sub>
+- `CRE-62239caa` **Credit Agricole CIB** — [Analyste Portefeuille Crédit Export H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117302&idOrigine=1533&LCID=1036&offerReference=2026-117302)
+  <sub>Montrouge · score 8 · vue le 2026-11-09 · **disparue le 2026-12-03**</sub>
 - `CRE-20a62fd1` **Credit Agricole CIB** — [Analyste Risques Marché Equité H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117350&idOrigine=1533&LCID=1036&offerReference=2026-117350)
   <sub>Montrouge · score 8 · vue le 2026-11-10 · **disparue le 2026-11-12**</sub>
 - `CRE-eab67d11` **Credit Agricole CIB** — [Analyste Trading Équité Structurée H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117360&idOrigine=1533&LCID=1036&offerReference=2026-117360)
   <sub>Montrouge · score 8 · vue le 2026-11-10 · **disparue le 2026-11-12**</sub>
 - `CRE-e1c29d8b` **Credit Agricole CIB** — [Assistant Data IPV Equity H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117434&idOrigine=1533&LCID=1036&offerReference=2026-117434)
   <sub>Montrouge · score 8 · vue le 2026-11-13 · **disparue le 2026-11-26**</sub>
-- `CRE-b89af6a0` **Credit Agricole CIB** — [Analyste IT Commando Fixed Income (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117508&idOrigine=1533&LCID=1036&offerReference=2026-117508)
-  <sub>Montrouge · score 8 · vue le 2026-11-17 · **disparue le 2026-11-18**</sub>
 - `CRE-1a45ffda` **Credit Agricole CIB** — [Analyste Corporate Loan Origination H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117546&idOrigine=1533&LCID=1036&offerReference=2026-117546)
   <sub>Montrouge · score 8 · vue le 2026-11-18 · **disparue le 2026-12-02**</sub>
 - `CRE-e3e61e13` **Credit Agricole CIB** — [Assistant Analyste CCR – Opérations de Marché H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117568&idOrigine=1533&LCID=1036&offerReference=2026-117568)
@@ -617,6 +647,8 @@ _Mis a jour le 2026-12-02_
   <sub>Montrouge · score 8 · vue le 2026-11-23 · **disparue le 2026-11-25**</sub>
 - `CRE-734f348f` **Credit Agricole CIB** — [Analyste Coverage - Midcaps H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117680&idOrigine=1533&LCID=1036&offerReference=2026-117680)
   <sub>Montrouge · score 8 · vue le 2026-11-23 · **disparue le 2026-11-25**</sub>
+- `CRE-6d67e521` **Credit Agricole CIB** — [Assistant Trader H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117265&idOrigine=1533&LCID=1036&offerReference=2026-117265)
+  <sub>Montrouge · score 8 · vue le 2026-11-24 · **disparue le 2026-12-03**</sub>
 - `CRE-07acf1c9` **Credit Agricole CIB** — [Analyste M&A Stage - Energy Transition H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117707&idOrigine=1533&LCID=1036&offerReference=2026-117707)
   <sub>Montrouge · score 8 · vue le 2026-11-24 · **disparue le 2026-11-25**</sub>
 - `CRE-10a20fd6` **Credit Agricole CIB** — [Assistant analyste titrisation – Capital Markets Funding H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117729&idOrigine=1533&LCID=1036&offerReference=2026-117729)
@@ -625,6 +657,10 @@ _Mis a jour le 2026-12-02_
   <sub>Saint-Quentin en Yvelines · score 8 · vue le 2026-11-24 · **disparue le 2026-11-25**</sub>
 - `CRI-839ac2b8` **Criteo** — [Product Data Scientist Intern](https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Paris/Product-Data-Scientist-Intern_r15715-1)
   <sub>Paris · score 8 · vue le 2026-09-14 · **disparue le 2026-11-18**</sub>
+- `HIT-252b10e1` **Hitachi** — [STAGE – Ingénieur Computer Vision  H/F](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Computer-Vision--H-F_R0153230)
+  <sub>Vélizy-Villacoublay, Île-de-France, France · score 8 · vue le 2026-11-27 · **disparue le 2026-12-03**</sub>
+- `HIT-29e6638b` **Hitachi** — [STAGE – Ingénieur IA / Computer Vision – Génération de données vidéos synthétiques H/F](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Computer-Vision-Simulation-H-F_R0153231)
+  <sub>Vélizy-Villacoublay, Île-de-France, France · score 8 · vue le 2026-11-27 · **disparue le 2026-12-03**</sub>
 - `HUD-e53dd1cb` **Hudson River Trading** — [Data Scientist Intern - 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8222413)
   <sub>London, United Kingdom · score 8 · vue le 2026-09-23 · **disparue le 2026-10-06**</sub>
 - `IVA-b1558001` **Ivalua** — [Stage de fin d'études - Ingénieur Cybersécurité (F/H)](https://boards.greenhouse.io/ivalua/jobs/8000081?gh_jid=8000081)
@@ -633,8 +669,12 @@ _Mis a jour le 2026-12-02_
   <sub>Paris, France · score 8 · vue le 2026-10-06 · **disparue le 2026-10-26**</sub>
 - `ROT-092e5fe4` **Rothschild & Co** — [Stage Data Manager Reporting - Octobre 2026](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Data-Manager-Reporting---Janvier-2027_JR016379)
   <sub>Paris · score 8 · vue le 2026-09-14 · **disparue le 2026-10-12**</sub>
+- `ROT-a2ce9e12` **Rothschild & Co** — [Stage Analyste Banquier Conseil - Equipe Corporate Banking Paris – Juillet 2026](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Analyste-Banquier-Conseil---Equipe-Corporate-Banking-Paris---Juillet-2026_JR014867)
+  <sub>Paris · score 8 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
 - `ROT-274ae274` **Rothschild & Co** — [Stage Data Analyst - Banque Privée - Janvier 2026](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Data-Analyst---Banque-Prive---Janvier-2026_JR014190)
   <sub>Paris · score 8 · vue le 2026-09-14 · **disparue le 2026-10-19**</sub>
+- `ROT-784c5ab4` **Rothschild & Co** — [Stage Venture Philanthropy Analyst – R&Co4Generations – Février 2025](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Venture-Philanthropy-Analyst---R-Co4Generations---Fvrier-2025_JR012488)
+  <sub>Paris · score 8 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
 - `SAM-359592b2` **Samsung** — [Stage Data Analyst MX B2B (H/F)](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6-rue-Fructidor-Saint-Ouen-France/Stage-Data-Analyst-MX-B2B--H-F-_R120794)
   <sub>6 rue Fructidor, Saint-Ouen, France · score 8 · vue le 2026-09-23 · **disparue le 2026-09-29**</sub>
 - `SHI-06cd46f9` **Shift Technology** — [Data Science internship - Spanish speaker (6months)](https://job-boards.greenhouse.io/shifttechnology/jobs/7676940003)
@@ -677,6 +717,8 @@ _Mis a jour le 2026-12-02_
   <sub>Paris Area · score 7 · vue le 2026-10-13 · **disparue le 2026-10-15**</sub>
 - `ALM-4f78b48f` **Alma** — [Structured Finance Analyst Intern](https://job-boards.eu.greenhouse.io/alma31/jobs/4995293101)
   <sub>Paris, Paris, France · score 7 · vue le 2026-10-01 · **disparue le 2026-10-19**</sub>
+- `AMU-48611e01` **Amundi** — [Fund Analyst - Multi-Asset Solutions Intern M/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117086&idOrigine=170287&LCID=1036&offerReference=2026-117086)
+  <sub>Dublin · score 7 · vue le 2026-11-03 · **disparue le 2026-12-03**</sub>
 - `AND-9a576f47` **Anduril Industries** — [2027 Mechanical Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5232027007?gh_jid=5232027007)
   <sub>Dublin, Dublin, Ireland · score 7 · vue le 2026-09-14 · **disparue le 2026-09-18**</sub>
 - `AND-d6aad311` **Anduril Industries** — [2027 Quality & Test Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5231653007?gh_jid=5231653007)
@@ -703,6 +745,8 @@ _Mis a jour le 2026-12-02_
   <sub>London · score 7 · vue le 2026-09-14</sub>
 - `EUR-cbb0caea` **Euronext** — [Commodities Data Analyst Intern](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Commodities-Data-Analyst-Intern_R28885-1)
   <sub>Paris · score 7 · vue le 2026-09-24 · **disparue le 2026-11-19**</sub>
+- `EUR-7ef06440` **Euronext** — [Equity Listing Analyst Intern](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Equity-Listing-Analyst-Intern_R29151)
+  <sub>Paris · score 7 · vue le 2026-10-08 · **disparue le 2026-12-03**</sub>
 - `EUR-97bf44d3` **Euronext** — [Internship – M&A Analyst](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Internship---M-A-Analyst_R28324-1)
   <sub>Paris · score 7 · vue le 2026-10-29 · **disparue le 2026-12-01**</sub>
 - `FTI-2113cde5` **FTI Consulting** — [2027 Summer Internship, Data & Analytics](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/London-United-Kingdom/XMLNAME-2027-Summer-Internship--Data---Analytics_JR260771)
@@ -761,12 +805,8 @@ _Mis a jour le 2026-12-02_
   <sub>London, GBR · score 7 · vue le 2026-09-14 · **disparue le 2026-09-16**</sub>
 - `PIM-da7530e9` **PIMCO** — [2027 Summer Intern - Account Analyst, London (Arabic or French Speaking)](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/XMLNAME-2027-Summer-Intern---Account-Analyst--London--Arabic--French-or-Italian-Speaking-_R106802)
   <sub>London, GBR · score 7 · vue le 2026-09-16 · **disparue le 2026-10-28**</sub>
-- `PIN-44671979` **Pinterest** — [Software Engineering Intern 2027 (Dublin)](https://www.pinterestcareers.com/jobs/?gh_jid=8138034)
-  <sub>Dublin, IE · score 7 · vue le 2026-10-01 · **disparue le 2026-11-24**</sub>
-- `PIN-9fc328e2` **Pinterest** — [Software Engineering Intern 2027 (Zurich)](https://www.pinterestcareers.com/jobs/?gh_jid=8214745)
-  <sub>Zurich, CH · score 7 · vue le 2026-10-01 · **disparue le 2026-11-24**</sub>
-- `QUB-40d43319` **Qube Research & Technologies** — [2027 - Internship, Business Data Analytics](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002)
-  <sub>London · score 7 · vue le 2026-11-02 · **disparue le 2026-11-24**</sub>
+- `PIM-c3485030` **PIMCO** — [2027 Summer Intern - Account Analyst, London](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/XMLNAME-2027-Summer-Intern---Account-Analyst--London--Arabic--French-or-Italian-Speaking-_R106802)
+  <sub>London, GBR · score 7 · vue le 2026-10-27 · **disparue le 2026-12-03**</sub>
 - `SCA-80053924` **Scale AI** — [Software Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4730846005)
   <sub>London, UK · score 7 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
 - `SCH-17202ab3` **Schonfeld** — [2027 Risk Analyst (DMFI) Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8172053)
@@ -791,6 +831,8 @@ _Mis a jour le 2026-12-02_
   <sub>London, United Kingdom · score 6 · vue le 2026-09-14 · **disparue le 2026-11-03**</sub>
 - `GRE-6c4e123e` **G-Research** — [Machine Learning Engineer Intern](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Engineer-Intern_R3773)
   <sub>London, UK · score 6 · vue le 2026-10-06 · **disparue le 2026-10-08**</sub>
+- `GRE-57c05182` **G-Research** — [Machine Learning Engineer Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Engineer-Intern_R3773)
+  <sub>London, UK · score 6 · vue le 2026-10-07 · **disparue le 2026-12-03**</sub>
 - `RED-8e1e5644` **Red Hat** — [Software Engineering Intern - OpenShift AI (Dublin office, Ireland)](https://redhat.wd5.myworkdayjobs.com/jobs/job/Dublin---MSO/Software-Engineering-Intern---OpenShift-AI--Dublin-office--Ireland-_R-059198)
   <sub>Dublin - MSO · score 6 · vue le 2026-09-14 · **disparue le 2026-09-28**</sub>
 - `SQU-bc544e41` **Squarepoint Capital** — [Junior Quant Developer](https://www.squarepoint-capital.com/open-opportunities?id=6034466&gh_jid=6034466)
@@ -867,6 +909,8 @@ _Mis a jour le 2026-12-02_
   <sub>Montrouge · score 5 · vue le 2026-09-21 · **disparue le 2026-09-21**</sub>
 - `EQT-a0292432` **EQT Group** — [Summer Analyst Programme 2027 – EQT Real Estate](https://job-boards.eu.greenhouse.io/eqtpartners/jobs/5019561101)
   <sub>London, England, United Kingdom · score 5 · vue le 2026-10-28 · **disparue le 2026-11-09**</sub>
+- `GRE-5607ed1c` **G-Research** — [Data Science Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Data-Science-Internship_R3679)
+  <sub>London, UK · score 5 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
 - `HEW-8d0db398` **Hewlett Packard Enterprise** — [HPE Labs - EMEA Research Lab Ph.D. Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Munich-Bavaria-Germany/HPE-Labs---EMEA-Research-Lab-PhD-Intern_1192380)
   <sub>Munich, Bavaria, Germany · score 5 · vue le 2026-09-28 · **disparue le 2026-10-01**</sub>
 - `HIT-28f47b8f` **Hitachi** — [Internship in Foundation Models and Optimization for Power Grids 80 - 100% (f/m/d)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-Foundation-Models-and-Optimization-for-Power-Grids-80---100---f-m-d-_R0145074)
@@ -887,20 +931,16 @@ _Mis a jour le 2026-12-02_
   <sub>London · score 5 · vue le 2026-09-28 · **disparue le 2026-11-02**</sub>
 - `NVI-62e74f9f` **NVIDIA** — [Software Engineering Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184)
   <sub>Germany, Munich · score 5 · vue le 2026-11-03 · **disparue le 2026-11-10**</sub>
-- `PRI-b1f83338` **Private Equity Insights** — [Student Editorial & Industry Research Analyst at Private Equity Insights London, United Kingdom](https://job-boards.greenhouse.io/privateequityinsights/jobs/6530015003)
-  <sub>London, United Kingdom · score 5 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
-- `PRI-8c585039` **Private Equity Insights** — [Student Research Analyst at Private Equity Insights London, United Kingdom](https://job-boards.greenhouse.io/privateequityinsights/jobs/6516865003)
-  <sub>London, United Kingdom · score 5 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
 - `QUB-3bbdec52` **Qube Research & Technologies** — [VIE in Research](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/4812537002)
   <sub>London · score 5 · vue le 2026-09-14 · **disparue le 2026-11-06**</sub>
-- `QUB-67ec0258` **Qube Research & Technologies** — [2027 – Internship or Graduate, FPGA Engineering](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002)
-  <sub>London, Paris, New York · score 5 · vue le 2026-10-02 · **disparue le 2026-11-24**</sub>
 - `SHI-0af30158` **Shift Technology** — [Junior Backend Developer, C# .Net - Paris](https://job-boards.greenhouse.io/shifttechnology/jobs/8010298003)
   <sub>France - Paris · score 5 · vue le 2026-10-01 · **disparue le 2026-10-14**</sub>
 - `SPE-b945bb76` **Spektrum** — [Junior Biometrics Analyst](https://spektrum-group.com/jobs?gh_jid=4116115101)
   <sub>Strasbourg, France · score 5 · vue le 2026-09-14 · **disparue le 2026-09-18**</sub>
 - `SPE-3a7d9144` **Spektrum** — [Junior Test Engineer](https://spektrum-group.com/jobs?gh_jid=4116043101)
   <sub>Strasbourg, France · score 5 · vue le 2026-09-14 · **disparue le 2026-09-18**</sub>
+- `SWI-926ceada` **Swiss Life** — [Alternance Développeur Business Intelligence H/F](https://swisslife.wd3.myworkdayjobs.com/Swiss_Life_Asset_Managers_Career_Site/job/Paris/Alternance-Dveloppeur-Business-Intelligence-H-F_R06883)
+  <sub>Paris · score 5 · vue le 2026-09-15 · **disparue le 2026-12-03**</sub>
 - `A-fd02fe94` **A11** — [M&A Analyst - Internship (m/f/d)](https://job-boards.greenhouse.io/projectaservicesgmbhcokg/jobs/8634261002)
   <sub>Berlin · score 4 · vue le 2026-09-14 · **disparue le 2026-09-24**</sub>
 - `AMU-139fb1ab` **Amundi** — [Stage –  Développeur RPA UI Path  H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=116491&idOrigine=170287&LCID=1036&offerReference=2026-116491)
@@ -937,10 +977,16 @@ _Mis a jour le 2026-12-02_
   <sub>Berlin, Germany · score 4 · vue le 2026-09-14 · **disparue le 2026-09-21**</sub>
 - `EUR-31b79411` **Euronext** — [Risk and Compliance Transformation - intern](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Risk-and-Compliance-Transformation---intern_R28132-1)
   <sub>Paris · score 4 · vue le 2026-09-14 · **disparue le 2026-09-16**</sub>
+- `EUR-262cc186` **Euronext** — [Listing Analyst intern](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Amsterdam/Listing-Analyst-intern_R29517)
+  <sub>Amsterdam · score 4 · vue le 2026-11-13 · **disparue le 2026-12-03**</sub>
 - `FTI-802fed9a` **FTI Consulting** — [Summer Internship, Data, Tech & Transformation, Corporate Finance](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/London-United-Kingdom/Summer-Internship--Data--Tech---Transformation_JR260712)
   <sub>London, United Kingdom · score 4 · vue le 2026-10-26 · **disparue le 2026-11-20**</sub>
 - `GRE-75d74306` **G-Research** — [Software Engineering Intern](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Software-Engineering-Intern_R3746)
   <sub>London, UK · score 4 · vue le 2026-09-21 · **disparue le 2026-09-22**</sub>
+- `GRE-2433de4a` **G-Research** — [Software Engineering Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Software-Engineering-Intern_R3746)
+  <sub>London, UK · score 4 · vue le 2026-09-22 · **disparue le 2026-12-03**</sub>
+- `GRE-9ceb242d` **G-Research** — [Infrastructure Software Engineering Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883)
+  <sub>London, UK · score 4 · vue le 2026-11-24 · **disparue le 2026-12-03**</sub>
 - `GAR-41b7b59d` **Garda Capital Partners** — [Business Analyst Intern](https://job-boards.greenhouse.io/gardacp/jobs/6180020004)
   <sub>Geneva, Geneva, Switzerland · score 4 · vue le 2026-09-14 · **disparue le 2026-11-11**</sub>
 - `HOW-3161c1ea` **Howden** — [Junior Quantitative Analyst (Credit & Financial Risk)](https://hyperiongrp.wd3.myworkdayjobs.com/Hyperion_External/job/Switzerland---Bodmerstrasse-9/Junior-Quantitative-Analyst--Credit---Financial-Risk-_R0018956)
@@ -949,6 +995,8 @@ _Mis a jour le 2026-12-02_
   <sub>London, United Kingdom · score 4 · vue le 2026-09-14 · **disparue le 2026-10-06**</sub>
 - `IMC-e01a12f1` **IMC** — [Macro Analyst Intern](https://job-boards.eu.greenhouse.io/imc/jobs/4941380101)
   <sub>Amsterdam, Netherlands · score 4 · vue le 2026-09-14 · **disparue le 2026-11-09**</sub>
+- `IMC-26d12791` **IMC** — [Software Engineer Intern](https://job-boards.eu.greenhouse.io/imc/jobs/4667854101)
+  <sub>Amsterdam, Netherlands · score 4 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
 - `ISS-330f174b` **ISS STOXX** — [Internship - Corporate Governance Data Procurement (m/w/d)](https://issgovernance.wd1.myworkdayjobs.com/ISScareers/job/Berlin-Germany/Internship---Corporate-Governance-Data-Procurement--m-w-d-_JR_10434)
   <sub>Berlin, Germany · score 4 · vue le 2026-10-05 · **disparue le 2026-11-23**</sub>
 - `ISS-667cc77c` **ISS STOXX** — [Internship - Corporate Governance Executive Compensation Analyst EMEA (German Speaker) (m/w/d)](https://issgovernance.wd1.myworkdayjobs.com/ISScareers/job/Berlin-Germany/Internship---Corporate-Governance-Executive-Compensation-Analyst-EMEA--German-Speaker---m-w-d-_JR_10435)
@@ -973,16 +1021,14 @@ _Mis a jour le 2026-12-02_
   <sub>London · score 4 · vue le 2026-09-28 · **disparue le 2026-11-02**</sub>
 - `NTT-8b2441f0` **NTT DATA** — [AI Engineering Intern – Mistral AI & Forward Deployment](https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/LUX-Luxembourg-Office/AI-Engineering-Intern---Mistral-AI---Forward-Deployment_R-148688)
   <sub>LUX, Luxembourg Office · score 4 · vue le 2026-09-14 · **disparue le 2026-09-15**</sub>
+- `NTT-298baf35` **NTT DATA** — [AI Engineer - Internship](https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/Capellen-Luxembourg/AI-Engineer---Internship_R-152544-1)
+  <sub>Capellen, Luxembourg · score 4 · vue le 2026-11-23 · **disparue le 2026-12-03**</sub>
 - `PIM-390ce2f2` **PIMCO** — [2027 Summer Intern - Compliance Analyst, EMEA](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Dublin-IRL/XMLNAME-2027-Summer-Intern---Compliance-Analyst--EMEA_R106798)
   <sub>Dublin, IRL · score 4 · vue le 2026-09-14 · **disparue le 2026-10-30**</sub>
 - `PIM-76c675bf` **PIMCO** — [2027 Summer Intern - Investment Compliance Analyst, EMEA](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Dublin-IRL/XMLNAME-2027-Summer-Intern---Compliance-Analyst--EMEA_R106798)
   <sub>Dublin, IRL · score 4 · vue le 2026-10-30 · **disparue le 2026-11-02**</sub>
-- `PRI-fdc05c2d` **Private Equity Insights** — [Business Analyst Internship at Private Equity Insights](https://job-boards.greenhouse.io/privateequityinsights/jobs/5924544003)
-  <sub>London, United Kingdom · score 4 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
 - `RED-e6afde8b` **Red Hat** — [Software Engineering Internship - Agent Operations (Dublin, Ireland)](https://redhat.wd5.myworkdayjobs.com/jobs/job/Dublin---MSO/Software-Engineering-Internship---Agent-Operations--Dublin--Ireland-_R-059196)
   <sub>Dublin - MSO · score 4 · vue le 2026-10-22 · **disparue le 2026-10-23**</sub>
-- `RET-883a79f7` **Retail Insights** — [Business Analyst Internship at Retail Insights](https://job-boards.greenhouse.io/retailinsights/jobs/5924545003)
-  <sub>London, United Kingdom · score 4 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
 - `SAM-d8201c1a` **Samsara** — [Software Engineering Internship - London](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093)
   <sub>London - UK2 · score 4 · vue le 2026-09-14 · **disparue le 2026-11-04**</sub>
 - `SHA-351cdc87` **SharkNinja** — [Electronical Engineer Intern](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726669006)
@@ -1047,8 +1093,12 @@ _Mis a jour le 2026-12-02_
   <sub>lieu non precise · score 2 · vue le 2026-09-30 · **disparue le 2026-11-02**</sub>
 - `ACC-d2fc560d` **Accenture** — [Data and AI Engineer - Junior](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Ebene/Data-and-AI-Engineer---Junior_R00332685)
   <sub>lieu non precise · score 2 · vue le 2026-10-02 · **disparue le 2026-10-30**</sub>
+- `ACC-ce6c9606` **Accenture** — [Business Analyst - Intern](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Milano/Stage-in-area-Consulting_R00279776)
+  <sub>lieu non precise · score 2 · vue le 2026-11-05 · **disparue le 2026-12-03**</sub>
 - `ACC-6991645e` **Accenture** — [Junior AI Engineer](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Junior-AI-Engineer_R00371927-1)
   <sub>lieu non precise · score 2 · vue le 2026-11-12 · **disparue le 2026-11-17**</sub>
+- `ACC-5ab82988` **Accenture** — [Junior AI Software Developer](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Prague/AI-Engineer--Agentic-Systems-_R00344521)
+  <sub>lieu non precise · score 2 · vue le 2026-11-23 · **disparue le 2026-12-03**</sub>
 - `ADY-be53e853` **Adyen** — [Junior Data Analyst- Finance and Commercial](https://job-boards.greenhouse.io/adyen/jobs/8226017)
   <sub>Amsterdam · score 2 · vue le 2026-10-02 · **disparue le 2026-10-05**</sub>
 - `AFF-1ab4163d` **Affirm** — [Software Engineer I (New Grad 2027)](https://job-boards.greenhouse.io/affirm/jobs/8011718003)
@@ -1161,20 +1211,12 @@ _Mis a jour le 2026-12-02_
   <sub>Germany, Munich · score 2 · vue le 2026-11-23 · **disparue le 2026-11-26**</sub>
 - `NVI-17009c8d` **NVIDIA** — [Developer Technology Intern - Video](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859)
   <sub>Germany, Wuerselen · score 2 · vue le 2026-11-25 · **disparue le 2026-11-26**</sub>
+- `NVI-6f649543` **NVIDIA** — [Software Engineer Intern - Test Infrastructure](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593)
+  <sub>Germany, Wuerselen · score 2 · vue le 2026-11-30 · **disparue le 2026-12-03**</sub>
 - `OCT-b0436099` **Octus** — [Junior Credit Analyst - Private Credit](https://job-boards.greenhouse.io/octus/jobs/5238800007)
   <sub>London, England, United Kingdom · score 2 · vue le 2026-09-23 · **disparue le 2026-11-18**</sub>
 - `OPT-6c5ca4af` **Optiver** — [Graduate Equity Analyst (2027 Start)](https://www.optiver.com/join-us/jobs/8700160002/?gh_jid=8700160002)
   <sub>Amsterdam, North Holland, Netherlands · score 2 · vue le 2026-09-14 · **disparue le 2026-11-23**</sub>
-- `PRI-f799eef4` **Private Equity Insights** — [Student Analyst at Private Equity Insights London, United Kingdom](https://job-boards.greenhouse.io/privateequityinsights/jobs/6530014003)
-  <sub>London, United Kingdom · score 2 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
-- `PRI-e5fa8311` **Private Equity Insights** — [Student Editorial Analyst at Private Equity Insights London, United Kingdom](https://job-boards.greenhouse.io/privateequityinsights/jobs/6516821003)
-  <sub>London, United Kingdom · score 2 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
-- `PRI-cdb22715` **Private Equity Insights** — [Student Private Equity Editorial Analyst at Private Equity Insights London, United Kingdom](https://job-boards.greenhouse.io/privateequityinsights/jobs/6530016003)
-  <sub>London, United Kingdom · score 2 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
-- `PRI-eb8c8e18` **Private Equity Insights** — [Student Private Equity Media Analyst at Private Equity Insights London, United Kingdom](https://job-boards.greenhouse.io/privateequityinsights/jobs/6516867003)
-  <sub>London, United Kingdom · score 2 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
-- `RAI-d6de8859` **Raisin** — [Working Student - Business Analyst, Growth & Operations (m/f/d) – Dutch Market](https://job-boards.eu.greenhouse.io/raisin/jobs/4953669101)
-  <sub>Berlin, Berlin, Germany · score 2 · vue le 2026-11-17 · **disparue le 2026-11-24**</sub>
 - `RAI-1263cfe0` **Raisin** — [Working Student Software Engineer (m/f/d)](https://job-boards.eu.greenhouse.io/raisin/jobs/5032531101)
   <sub>Berlin, Berlin, Germany · score 2 · vue le 2026-11-18 · **disparue le 2026-11-19**</sub>
 - `ROT-5688c1ee` **Rothschild & Co** — [Equity Research Analyst (Graduate or 1 years' experience buy/sell side)](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/London/Equity-Research-Analyst--1-years--experience-buy-or-sell-side-_JR016544)
@@ -1203,12 +1245,16 @@ _Mis a jour le 2026-12-02_
   <sub>Montrouge · score 1 · vue le 2026-09-30 · **disparue le 2026-10-01**</sub>
 - `CRI-9412c98f` **Criteo** — [Site Reliability Engineer Apprentice (1+ years)](https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Paris/Site-Reliability-Engineer-Apprentice_r19786)
   <sub>Paris · score 1 · vue le 2026-09-14 · **disparue le 2026-09-16**</sub>
+- `GRE-97da70db` **G-Research** — [Graduate Machine Learning Engineer](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Graduate-Machine-Learning-Engineer_R3760)
+  <sub>London, UK · score 1 · vue le 2026-10-05 · **disparue le 2026-12-03**</sub>
 - `VER-c6841818` **Verkada** — [Technical Support Engineer - Industrial Placement 2027 (12-months)](https://job-boards.greenhouse.io/verkada/jobs/5162206007)
   <sub>London · score 1 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `ACC-cf9084ea` **Accenture** — [Junior Analyst in Automotive team](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Junior-Analyst-in-Automotive-team_R00364340)
   <sub>lieu non precise · score 0 · vue le 2026-10-14 · **disparue le 2026-11-04**</sub>
 - `ACC-4109edc7` **Accenture** — [Content Moderator (Junior Data Analyst) with Italian](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Krakow-High-5ive-Development/Content-Moderator--Junior-Data-Analyst--with-Italian_R00362250)
   <sub>lieu non precise · score 0 · vue le 2026-11-09 · **disparue le 2026-11-16**</sub>
+- `ACC-e47de2cf` **Accenture** — [Graduate 2027 | Supply Chain & Engineering](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Oslo/Graduate-2027---Supply-Chain---Engineering_R00372105)
+  <sub>lieu non precise · score 0 · vue le 2026-11-13 · **disparue le 2026-12-03**</sub>
 - `BAR-93ef7e6d` **Barclays** — [2027 Technology Developer Graduate Program Whippany](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/XMLNAME-2027-Technology-Developer-Graduate-Program-Whippany_JR-0000123244)
   <sub>lieu non precise · score 0 · vue le 2026-09-14 · **disparue le 2026-09-18**</sub>
 - `CAP-7babbecd` **Capgemini** — [Graduate Mechanical Engineer (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4971999101)
@@ -1297,8 +1343,6 @@ _Mis a jour le 2026-12-02_
   <sub>London, England, United Kingdom · score -1 · vue le 2026-09-14 · **disparue le 2026-10-20**</sub>
 - `SAM-b6fcada3` **Samsara** — [Software Engineer I (New Grad)](https://www.samsara.com/company/careers/roles/8097345?gh_jid=8097345)
   <sub>London - UK2 · score -1 · vue le 2026-09-14 · **disparue le 2026-11-04**</sub>
-- `SCA-6f2b17dc` **Scale AI** — [Software Engineer - New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4730862005)
-  <sub>London, UK · score -1 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
 - `SQU-9e8e619b` **Squarepoint Capital** — [Graduate Software Developer](https://www.squarepoint-capital.com/open-opportunities?id=6040910&gh_jid=6040910)
   <sub>London, Montreal, Singapore · score -1 · vue le 2026-09-14 · **disparue le 2026-10-06**</sub>
 - `SQU-44757d53` **Squarepoint Capital** — [Graduate Trading Applications Specialist](https://www.squarepoint-capital.com/open-opportunities?id=6100081&gh_jid=6100081)
@@ -1367,7 +1411,7 @@ _Mis a jour le 2026-12-02_
 - `IMC-005499a7` **IMC** — [Machine Learning Research Intern - Summer 2027 - Amsterdam](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101)
   <sub>Amsterdam, Netherlands · score 12 · vue le 2026-09-14 · **disparue le 2026-10-06**</sub>
 - `QUB-d0d85c8f` **Qube Research & Technologies** — [2027 - Internship, Data Engineering](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002)
-  <sub>Paris, London · score 12 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
+  <sub>Paris, London · score 12 · vue le 2026-09-14</sub>
 - `ROT-6bf2c87f` **Rothschild & Co** — [Stage Analyste Banquier Conseil - Corporate Banking - Janvier 2027](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Analyste-Banquier-Conseil---Corporate-Banking---Janvier-2027_JR016412)
   <sub>Paris · score 11 · vue le 2026-09-14 · **disparue le 2026-11-06**</sub>
 - `ROT-02933c4e` **Rothschild & Co** — [Stage Analyste Multi Gestion - Janvier 2027](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Analyste-Multi-Gestion---Janvier-2027_JR016414)
@@ -1377,7 +1421,7 @@ _Mis a jour le 2026-12-02_
 - `ROT-f7bb40fd` **Rothschild & Co** — [Stage Analyst Financier Buy Side  - Janvier 2027](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Analyst-Financier-Buy-Side----Janvier-2027_JR016378)
   <sub>Paris · score 11 · vue le 2026-09-14 · **disparue le 2026-11-06**</sub>
 - `ROT-b399c686` **Rothschild & Co** — [Stage – Analyste Développement Durable – Five Arrows – Mars 2027](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage---Analyste-Dveloppement-Durable---Five-Arrows---Mars-2027_JR016142)
-  <sub>Paris · score 11 · vue le 2026-09-14</sub>
+  <sub>Paris · score 11 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
 - `PIM-5984f595` **PIMCO** — [2027 Summer Intern - Credit Research Analyst, EMEA](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/XMLNAME-2027-Summer-Intern---Credit-Research-Analyst--EMEA_R106805)
   <sub>London, GBR · score 10 · vue le 2026-09-14 · **disparue le 2026-09-23**</sub>
 - `CEL-f5a1fae8` **Celonis** — [Intern AI & Management Consulting (Value Engineering)](https://job-boards.greenhouse.io/celonis/jobs/7767090003?gh_jid=7767090003)
