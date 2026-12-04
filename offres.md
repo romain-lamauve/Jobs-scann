@@ -2,9 +2,9 @@
 
 _Mis a jour le 2026-12-04_
 
-🟢 0 | 🔵 3 | ⚪ 154 | 🟣 9 | 🔴 630 | ⚫ 16
+🟢 0 | 🔵 4 | ⚪ 174 | 🟣 9 | 🔴 610 | ⚫ 16
 
-## 🔵 Postule - en attente (3)
+## 🔵 Postule - en attente (4)
 
 - `JUM-025cd239` **Jump Trading** — [Campus Quantitative Researcher (M1/M2 Intern)](https://www.jumptrading.com/hr/job?gh_jid=8059384)
   <sub>London; Paris · score 25 · vue le 2026-09-14</sub>
@@ -12,8 +12,10 @@ _Mis a jour le 2026-12-04_
   <sub>Chicago; London · score 20 · vue le 2026-09-14</sub>
 - `JUM-0a9dc47b` **Jump Trading** — [Campus Quantitative Researcher (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8010307)
   <sub>London; Amsterdam · score 17 · vue le 2026-09-14</sub>
+- `TOW-6c25a5bc` **Tower Research Capital** — [Quantitative Developer Intern](https://www.tower-research.com/open-positions/?gh_jid=7011493)
+  <sub>Paris · score 11 · vue le 2026-09-14</sub>
 
-## ⚪ A traiter (60) — 94 autres sous le seuil de score 5
+## ⚪ A traiter (60) — 114 autres sous le seuil de score 5
 
 - `QUB-06dc3f4a` **Qube Research & Technologies** — [2027 - Internship, Quantitative Research and Trading](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002)
   <sub>Aarhus, Budapest, Dubai, London, Paris, Zurich · score 25 · vue le 2026-10-05</sub>
@@ -21,10 +23,16 @@ _Mis a jour le 2026-12-04_
   <sub>London, United Kingdom; Singapore · score 23 · vue le 2026-11-11</sub>
 - `POI-f72c7330` **Point72** — [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002)
   <sub>London, Paris, Hong Kong, Tokyo · score 22 · vue le 2026-09-14</sub>
+- `SQU-3e49c19b` **Squarepoint Capital** — [Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853)
+  <sub>London, Paris, New York, Singapore, Hong Kong · score 22 · vue le 2026-09-14</sub>
 - `OPT-c86f973b` **Optiver** — [Quantitative Research Internship (2027 Start)](https://www.optiver.com/join-us/jobs/8488699002/?gh_jid=8488699002)
   <sub>Amsterdam, North Holland, Netherlands · score 20 · vue le 2026-09-14</sub>
 - `SCH-30090514` **Schonfeld** — [2027 PhD Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8400915)
   <sub>London, England, United Kingdom · score 20 · vue le 2026-11-19</sub>
+- `TOW-4a9c9425` **Tower Research Capital** — [Quantitative Research Internship - 6 Months, Central Execution Research](https://www.tower-research.com/open-positions/?gh_jid=8113986)
+  <sub>London · score 20 · vue le 2026-09-14</sub>
+- `VIR-368fd80f` **Virtu Financial** — [2027 Internship - Quantitative Researcher (Master or PhD)](https://job-boards.greenhouse.io/virtu/jobs/8631180002)
+  <sub>Dublin, Ireland · score 20 · vue le 2026-09-14</sub>
 - `QUB-3d1afaa8` **Qube Research & Technologies** — [2027 - Internship, Software Engineering and Quantitative Development](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002)
   <sub>London, Paris, Wrocław, Zurich, Dubai, Amsterdam · score 16 · vue le 2026-11-16</sub>
 - `AMU-39f0360b` **Amundi** — [Stagiaire Quantitative Specialist - ETF H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117930&idOrigine=170287&LCID=1036&offerReference=2026-117930)
@@ -39,8 +47,6 @@ _Mis a jour le 2026-12-04_
   <sub>France - Paris · score 11 · vue le 2026-10-20</sub>
 - `CRE-cccde809` **Credit Agricole CIB** — [Assistant IA et ML H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117993&idOrigine=1533&LCID=1036&offerReference=2026-117993)
   <sub>Montrouge · score 10 · vue le 2026-12-04</sub>
-- `MIR-4b31d5c8` **Mirakl** — [Data & People analytics Intern - January 2027](https://job-boards.greenhouse.io/mirakl/jobs/6220219004)
-  <sub>Paris, France · score 10 · vue le 2026-11-12</sub>
 - `MON-6f16928f` **MongoDB** — [2027 - Software Engineer Intern, Dublin - 6 Month Internship](https://www.mongodb.com/careers/job/?gh_jid=8258279)
   <sub>Dublin · score 10 · vue le 2026-10-09</sub>
 - `ALI-b600690a` **AlixPartners** — [AI & Data – Intern](https://www.alixpartners.com/careers/7537505003?gh_jid=7537505003)
@@ -55,8 +61,8 @@ _Mis a jour le 2026-12-04_
   <sub>Dublin, IE · score 9 · vue le 2026-10-05</sub>
 - `QUB-84d04b88` **Qube Research & Technologies** — [2027 Internship – Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002)
   <sub>London, Paris, New York · score 9 · vue le 2026-10-02</sub>
-- `CRE-a36594fa` **Credit Agricole CIB** — [Développeur C# H/F – FO Booking  Risk - Non Linear IT H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=109924&idOrigine=1533&LCID=1036&offerReference=2026-109924)
-  <sub>Montrouge · score 8 · vue le 2026-09-17</sub>
+- `TOW-7ac2ad05` **Tower Research Capital** — [Quantitative Trader/Researcher Graduate Programme 2027](https://www.tower-research.com/open-positions/?gh_jid=8037824)
+  <sub>London · score 9 · vue le 2026-09-14</sub>
 - `CRE-21a1720d` **Credit Agricole CIB** — [Analyste - Monitoring Portefeuille ESG H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117669&idOrigine=1533&LCID=1036&offerReference=2026-117669)
   <sub>Montrouge · score 8 · vue le 2026-09-22</sub>
 - `CRE-20a62fd1` **Credit Agricole CIB** — [Analyste Risques Marché Equité H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117350&idOrigine=1533&LCID=1036&offerReference=2026-117350)
@@ -65,6 +71,8 @@ _Mis a jour le 2026-12-04_
   <sub>Montrouge · score 8 · vue le 2026-11-23</sub>
 - `CRE-734f348f` **Credit Agricole CIB** — [Analyste Coverage - Midcaps H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117680&idOrigine=1533&LCID=1036&offerReference=2026-117680)
   <sub>Montrouge · score 8 · vue le 2026-11-23</sub>
+- `CRE-7f3fa910` **Credit Agricole CIB** — [Développeur(euse) H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=118031&idOrigine=1533&LCID=1036&offerReference=2026-118031)
+  <sub>Saint-Quentin-en-Yvelines · score 8 · vue le 2026-12-04</sub>
 - `DRW-b9ac8f17` **DRW** — [Quantitative Trading Analyst Intern](https://job-boards.greenhouse.io/drweng/jobs/7957243)
   <sub>London · score 8 · vue le 2026-09-14</sub>
 - `GP-0bdf30e0` **G-P** — [Software Engineering Intern (6-Month Placement: January – June 2027)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003)
@@ -77,8 +85,6 @@ _Mis a jour le 2026-12-04_
   <sub>Amsterdam, Netherlands · score 8 · vue le 2026-09-14</sub>
 - `JUM-06a9eb81` **Jump Trading** — [Campus Quantitative Trader (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8050772)
   <sub>London; Amsterdam · score 8 · vue le 2026-09-14</sub>
-- `MIR-faf52509` **Mirakl** — [Data & People analytics Apprentice - January 2027](https://job-boards.greenhouse.io/mirakl/jobs/4846754004)
-  <sub>Paris, France · score 8 · vue le 2026-11-12</sub>
 - `CAP-17455b47` **Capgemini** — [AI Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995820101)
   <sub>United Kingdom · score 7 · vue le 2026-11-02</sub>
 - `CEL-82da90cc` **Celonis** — [Intern Technology & Management Consulting (Value Engineering)](https://job-boards.greenhouse.io/celonis/jobs/7962340003?gh_jid=7962340003)
@@ -121,27 +127,23 @@ _Mis a jour le 2026-12-04_
   <sub>Zurich, CH · score 7 · vue le 2026-10-01</sub>
 - `QUB-40d43319` **Qube Research & Technologies** — [2027 - Internship, Business Data Analytics](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002)
   <sub>London · score 7 · vue le 2026-11-02</sub>
+- `SQU-daee29af` **Squarepoint Capital** — [Intern Software Developer - London - 2027](https://www.squarepoint-capital.com/open-opportunities?id=7231006&gh_jid=7231006)
+  <sub>London · score 7 · vue le 2026-09-14</sub>
+- `SQU-7d0e4cb5` **Squarepoint Capital** — [Junior Commodities Fundamental Analyst](https://www.squarepoint-capital.com/open-opportunities?id=5929246&gh_jid=5929246)
+  <sub>Geneva, London, Paris, Singapore · score 7 · vue le 2026-09-14</sub>
+- `VIR-83aa3e25` **Virtu Financial** — [2027 Internship - Software Engineer](https://job-boards.greenhouse.io/virtu/jobs/8551566002)
+  <sub>Dublin, Ireland · score 7 · vue le 2026-09-14</sub>
 - `ENG-49d90a57` **Engelhart** — [AI & Agentic Platform Intern (AI & software engineering sandwich placement year)](https://job-boards.greenhouse.io/engelhart/jobs/8429849)
   <sub>London, United Kingdom · score 6 · vue le 2026-12-02</sub>
 - `FIV-965ec574` **Five Rings LLC - Careers** — [Campus Full Time 2027 - Quantitative Trader - Amsterdam](https://job-boards.greenhouse.io/fiveringsllc/jobs/5344213008)
   <sub>Amsterdam · score 6 · vue le 2026-09-14</sub>
-- `FIV-b82dc0c0` **Five Rings LLC - Careers** — [Campus Full Time 2027 - Quantitative Trader - London](https://job-boards.greenhouse.io/fiveringsllc/jobs/5255367008)
-  <sub>London · score 6 · vue le 2026-09-14</sub>
-- `CAP-1cceecb1` **Capgemini** — [Cloud Software Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4988184101)
-  <sub>United Kingdom · score 5 · vue le 2026-10-01</sub>
-- `CAP-e32a4314` **Capgemini** — [Electronics Engineering Internship - Summer Placement (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989398101)
-  <sub>United Kingdom · score 5 · vue le 2026-10-01</sub>
-- `CAP-a732c64e` **Capgemini** — [Mechanical Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4971566101)
-  <sub>United Kingdom · score 5 · vue le 2026-10-01</sub>
-- `CAP-c2b48770` **Capgemini** — [PhD Robotics Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995823101)
-  <sub>United Kingdom · score 5 · vue le 2026-10-01</sub>
 
 ## 🟣 CDI / sortie 2027 (hors stage) (9)
 
 - `SQU-c8748e6d` **Squarepoint Capital** — [Junior Quant Researcher - ML Alpha Research](https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464)
-  <sub>London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore · score 22 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
+  <sub>London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore · score 22 · vue le 2026-09-14</sub>
 - `SQU-b786b251` **Squarepoint Capital** — [Junior Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=239376&gh_jid=239376)
-  <sub>London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore · score 20 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
+  <sub>London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore · score 20 · vue le 2026-09-14</sub>
 - `FLO-aaa828c7` **Flow Traders** — [Junior Quantitative Researcher](https://job-boards.greenhouse.io/flowtraders/jobs/6492219)
   <sub>Amsterdam · score 15 · vue le 2026-09-14 · **disparue le 2026-09-21**</sub>
 - `MAV-011dff4a` **Maven** — [Graduate Quant Researcher 2027  London](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8048825)
@@ -157,7 +159,7 @@ _Mis a jour le 2026-12-04_
 - `GEN-28b06312` **Geneva Trading** — [Graduate Junior Discretionary Trader - Dublin](https://job-boards.greenhouse.io/genevatrading/jobs/5235738007)
   <sub>Dublin Ireland Office · score -1 · vue le 2026-09-14</sub>
 
-## 🔴 Mort (refus, offre fermee) (630)
+## 🔴 Mort (refus, offre fermee) (610)
 
 - `QUB-55413fa5` **Qube Research & Technologies** — [2027 - Internship, Quantitative Research and Trading](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002)
   <sub>Aarhus, Budapest, Dubai, Geneva, London, Paris, Zurich · score 25 · vue le 2026-09-14 · **disparue le 2026-10-06**</sub>
@@ -167,8 +169,6 @@ _Mis a jour le 2026-12-04_
   <sub>London, United Kingdom; New York, NY, United States; Singapore · score 23 · vue le 2026-09-14</sub>
 - `WOR-e4daaf3d` **WorldQuant** — [Quantitative Research Internship 2027](https://job-boards.greenhouse.io/worldquant/jobs/4393652006)
   <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 87 j** · **disparue le 2026-09-24**</sub>
-- `SQU-3e49c19b` **Squarepoint Capital** — [Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853)
-  <sub>London, Paris, New York, Singapore, Hong Kong · score 22 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `ENG-8a72be13` **Engelhart** — [Weather Quantitative Research Internship Programme](https://job-boards.greenhouse.io/engelhart/jobs/8191899)
   <sub>Grenoble, France · score 20 · vue le 2026-09-14 · **disparue le 2026-09-28**</sub>
 - `JPM-00890b2f` **JPMorgan Chase** — [2027 Quantitative Research – Asset Management - Summer Analyst Internship - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792010)
@@ -189,10 +189,6 @@ _Mis a jour le 2026-12-04_
   <sub>London, Paris, Zurich · score 20 · vue le 2026-09-14</sub>
 - `SCH-37a288e0` **Schonfeld** — [2027 DMFI Quant Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8187178)
   <sub>London, England, United Kingdom · score 20 · vue le 2026-09-14 · **disparue le 2026-10-27**</sub>
-- `TOW-4a9c9425` **Tower Research Capital** — [Quantitative Research Internship - 6 Months, Central Execution Research](https://www.tower-research.com/open-positions/?gh_jid=8113986)
-  <sub>London · score 20 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
-- `VIR-368fd80f` **Virtu Financial** — [2027 Internship - Quantitative Researcher (Master or PhD)](https://job-boards.greenhouse.io/virtu/jobs/8631180002)
-  <sub>Dublin, Ireland · score 20 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `DRW-060ce07d` **DRW** — [Quantitative Research Intern](https://job-boards.greenhouse.io/drweng/jobs/7957756)
   <sub>London · score 17 · vue le 2026-09-14</sub>
 - `GRE-41d843b8` **G-Research** — [Quant Research Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Quant-Research-Internship_R3691)
@@ -347,8 +343,6 @@ _Mis a jour le 2026-12-04_
   <sub>London, England, United Kingdom · score 11 · vue le 2026-09-16 · **disparue le 2026-10-23**</sub>
 - `SHI-a871e0bd` **Shift Technology** — [Data Scientist Internship (November, 6 months)](https://job-boards.greenhouse.io/shifttechnology/jobs/8005395003)
   <sub>France - Paris · score 11 · vue le 2026-09-28 · **disparue le 2026-11-12**</sub>
-- `TOW-6c25a5bc` **Tower Research Capital** — [Quantitative Developer Intern](https://www.tower-research.com/open-positions/?gh_jid=7011493)
-  <sub>Paris · score 11 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `VIR-fb22d771` **Virtu Financial** — [2027 Internship - Quantitative Trading](https://job-boards.greenhouse.io/virtu/jobs/8547254002)
   <sub>Dublin, Ireland · score 11 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
 - `AIR-7863a46d` **Air Liquide** — [STAGIAIRE PG FLOWS OPTIMISATION](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/STAGIAIRE-PG-FLOWS-OPTIMISATION_R10101673)
@@ -375,6 +369,8 @@ _Mis a jour le 2026-12-04_
   <sub>Paris · score 10 · vue le 2026-09-14 · **disparue le 2026-11-16**</sub>
 - `HOW-fc069435` **Howden** — [Catastrophe Research & Development Intern](https://hyperiongrp.wd3.myworkdayjobs.com/Hyperion_External/job/Edina--7701-France-Avenue-South/Catastrophe-Research---Development-Intern_R0019097)
   <sub>Edina – 7701 France Avenue South · score 10 · vue le 2026-09-14 · **disparue le 2026-10-16**</sub>
+- `MIR-4b31d5c8` **Mirakl** — [Data & People analytics Intern - January 2027](https://job-boards.greenhouse.io/mirakl/jobs/6220219004)
+  <sub>Paris, France · score 10 · vue le 2026-11-12 · **disparue le 2026-12-04**</sub>
 - `NVI-10df7377` **NVIDIA** — [PhD Research Intern, Robotics - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/PhD-Research-Intern--Robotics---Summer-2027_JR2027294)
   <sub>Switzerland, Zurich · score 10 · vue le 2026-10-09 · **disparue le 2026-10-13**</sub>
 - `NVI-1e861ff7` **NVIDIA** — [GenAI Algorithms Intern – Model Optimization for Inference](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/GenAI-Algorithms-Intern---Model-Optimization-for-Inference_JR2028597)
@@ -429,8 +425,6 @@ _Mis a jour le 2026-12-04_
   <sub>London, Paris · score 9 · vue le 2026-09-14 · **disparue le 2026-10-02**</sub>
 - `THO-ae774715` **Thomson Reuters** — [Research Scientist Intern](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Research-Scientist-Intern_JREQ205119)
   <sub>lieu non precise · score 9 · vue le 2026-11-05 · **disparue le 2026-11-11**</sub>
-- `TOW-7ac2ad05` **Tower Research Capital** — [Quantitative Trader/Researcher Graduate Programme 2027](https://www.tower-research.com/open-positions/?gh_jid=8037824)
-  <sub>London · score 9 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `WEL-f4bac786` **Welcome to the Jungle** — [Stage Data Scientist - Paris (H/F/X)](https://job-boards.greenhouse.io/artefactjobs/jobs/8785637002)
   <sub>9th arrondissement of Paris, 75009, Paris, France · score 9 · vue le 2026-09-14 · **disparue le 2026-09-22**</sub>
 - `AIR-652d0d0a` **Air Liquide** — [STAGE - SIEGE SOCIAL - Junior Metals Market Analyst H/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/STAGE---SIEGE-SOCIAL---Junior-Metals-Market-Analyst-H-F_R10101070)
@@ -547,6 +541,8 @@ _Mis a jour le 2026-12-04_
   <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-09-29**</sub>
 - `CRE-53ce9635` **Credit Agricole CIB** — [Analyste Risque de Crédit - Financement de Projets Renouvelables & Infrastructures H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=115622&idOrigine=1533&LCID=1036&offerReference=2026-115622)
   <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-09-29**</sub>
+- `CRE-a36594fa` **Credit Agricole CIB** — [Développeur C# H/F – FO Booking  Risk - Non Linear IT H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=109924&idOrigine=1533&LCID=1036&offerReference=2026-109924)
+  <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-12-04**</sub>
 - `CRE-a6803d7c` **Credit Agricole CIB** — [Développeur(euse) C# H/F – FO Booking  Risk - Non Linear IT H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=108774&idOrigine=1533&LCID=1036&offerReference=2026-108774)
   <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-10-16**</sub>
 - `CRE-53c49a6c` **Credit Agricole CIB** — [Analyste Risques ESG - Capital Naturel H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=115643&idOrigine=1533&LCID=1036&offerReference=2026-115643)
@@ -673,6 +669,8 @@ _Mis a jour le 2026-12-04_
   <sub>London, United Kingdom · score 8 · vue le 2026-09-23 · **disparue le 2026-10-06**</sub>
 - `IVA-b1558001` **Ivalua** — [Stage de fin d'études - Ingénieur Cybersécurité (F/H)](https://boards.greenhouse.io/ivalua/jobs/8000081?gh_jid=8000081)
   <sub>Massy - France · score 8 · vue le 2026-09-22 · **disparue le 2026-10-08**</sub>
+- `MIR-faf52509` **Mirakl** — [Data & People analytics Apprentice - January 2027](https://job-boards.greenhouse.io/mirakl/jobs/4846754004)
+  <sub>Paris, France · score 8 · vue le 2026-11-12 · **disparue le 2026-12-04**</sub>
 - `MIR-f2800aa0` **Mirakl - Labs** — [Data Scientist - Intern](https://job-boards.greenhouse.io/mirakllabs/jobs/6210559004)
   <sub>Paris, France · score 8 · vue le 2026-10-06 · **disparue le 2026-10-26**</sub>
 - `ROT-092e5fe4` **Rothschild & Co** — [Stage Data Manager Reporting - Octobre 2026](https://rothschildandco.wd3.myworkdayjobs.com/RothschildAndCo_Lateral/job/Paris/Stage-Data-Manager-Reporting---Janvier-2027_JR016379)
@@ -819,18 +817,12 @@ _Mis a jour le 2026-12-04_
   <sub>London, UK · score 7 · vue le 2026-09-14 · **disparue le 2026-11-24**</sub>
 - `SCH-17202ab3` **Schonfeld** — [2027 Risk Analyst (DMFI) Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8172053)
   <sub>London, England, United Kingdom · score 7 · vue le 2026-09-14 · **disparue le 2026-10-06**</sub>
-- `SQU-daee29af` **Squarepoint Capital** — [Intern Software Developer - London - 2027](https://www.squarepoint-capital.com/open-opportunities?id=7231006&gh_jid=7231006)
-  <sub>London · score 7 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
-- `SQU-7d0e4cb5` **Squarepoint Capital** — [Junior Commodities Fundamental Analyst](https://www.squarepoint-capital.com/open-opportunities?id=5929246&gh_jid=5929246)
-  <sub>Geneva, London, Paris, Singapore · score 7 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `THO-f260fe1d` **Thomson Reuters** — [Research Intern - Agentic AI / NLP / ML](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-Kingdom-London/Research-Intern---Agentic-AI---NLP---ML_JREQ205375)
   <sub>lieu non precise · score 7 · vue le 2026-11-20 · **disparue le 2026-12-02**</sub>
 - `THO-1b836307` **Thomson Reuters** — [Research Intern - KG / Agentic AI / ML](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-Kingdom-London/Research-Intern---KG---Agentic-AI---ML_JREQ205376)
   <sub>lieu non precise · score 7 · vue le 2026-11-20 · **disparue le 2026-12-02**</sub>
 - `TOW-e3d20df5` **Tower Research Capital** — [Business Analytics Intern - 6 Month Internship Opportunity](https://www.tower-research.com/open-positions/?gh_jid=8041512)
   <sub>Amsterdam · score 7 · vue le 2026-09-14 · **disparue le 2026-09-17**</sub>
-- `VIR-83aa3e25` **Virtu Financial** — [2027 Internship - Software Engineer](https://job-boards.greenhouse.io/virtu/jobs/8551566002)
-  <sub>Dublin, Ireland · score 7 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `WEL-2f832b00` **Welcome to the Jungle** — [Intern Data Analyst - Paris](https://job-boards.greenhouse.io/artefactjobs/jobs/8795539002)
   <sub>9th arrondissement of Paris, 75009, Paris, France · score 7 · vue le 2026-09-28 · **disparue le 2026-11-27**</sub>
 - `AIR-686a2554` **Airbus** — [Stage 2027- Ingénieur en SW développement embarqué Android (h/f)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/Stage-2027----pour-lve-ingnieur-en-SW-dveloppement-embarqu-Android_JR10445479)
@@ -843,8 +835,6 @@ _Mis a jour le 2026-12-04_
   <sub>London, UK · score 6 · vue le 2026-10-07 · **disparue le 2026-12-03**</sub>
 - `RED-8e1e5644` **Red Hat** — [Software Engineering Intern - OpenShift AI (Dublin office, Ireland)](https://redhat.wd5.myworkdayjobs.com/jobs/job/Dublin---MSO/Software-Engineering-Intern---OpenShift-AI--Dublin-office--Ireland-_R-059198)
   <sub>Dublin - MSO · score 6 · vue le 2026-09-14 · **disparue le 2026-09-28**</sub>
-- `SQU-bc544e41` **Squarepoint Capital** — [Junior Quant Developer](https://www.squarepoint-capital.com/open-opportunities?id=6034466&gh_jid=6034466)
-  <sub>London, Montreal, Singapore · score 6 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `WPP-9cf87d19` **WPP** — [Developer Intern (AI)](https://www.akqa.com/jobs/8007317/?gh_jid=8007317)
   <sub>Amsterdam · score 6 · vue le 2026-09-14 · **disparue le 2026-09-15**</sub>
 - `WPP-ab9374bc` **WPP** — [Search Engine Optimization stage (SEO)](https://job-boards.greenhouse.io/wppmedia/jobs/5443421008)
@@ -1045,10 +1035,6 @@ _Mis a jour le 2026-12-04_
   <sub>London - UK2 · score 4 · vue le 2026-09-14 · **disparue le 2026-11-04**</sub>
 - `SQU-8ebd843a` **Squarepoint Capital** — [Equities Analyst Summer Internship Program](https://www.squarepoint-capital.com/open-opportunities?id=8174630&gh_jid=8174630)
   <sub>New York, London · score 4 · vue le 2026-10-02 · **disparue le 2026-10-05**</sub>
-- `STR-1431457d` **Stripe** — [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130867)
-  <sub>London · score 4 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
-- `STR-69fe43ae` **Stripe** — [Software Engineer, Intern (Summer or Winter)](https://stripe.com/jobs/search?gh_jid=8097801)
-  <sub>Dublin · score 4 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `TOA-ccc24a14` **Toast** — [Software Engineering Intern](https://careers.toasttab.com/jobs?gh_jid=8187654)
   <sub>Dublin, Ireland · score 4 · vue le 2026-09-14 · **disparue le 2026-10-05**</sub>
 - `WOR-fdf02778` **Workwize** — [Intern Product Engineer](https://job-boards.eu.greenhouse.io/workwize/jobs/4958238101)
@@ -1087,10 +1073,6 @@ _Mis a jour le 2026-12-04_
   <sub>Dublin, IRL · score 3 · vue le 2026-09-14 · **disparue le 2026-11-02**</sub>
 - `PIM-d1e8a6b3` **PIMCO** — [2027 Summer Intern - Funds & Operations Analyst, EMEA](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Dublin-IRL/XMLNAME-2027-Summer-Intern---Funds---Operations-Analyst--EMEA_R106796)
   <sub>Dublin, IRL · score 3 · vue le 2026-09-14 · **disparue le 2026-11-02**</sub>
-- `SQU-e2016ba3` **Squarepoint Capital** — [Graduate Quant Developer](https://www.squarepoint-capital.com/open-opportunities?id=7918610&gh_jid=7918610)
-  <sub>London, Montreal, Singapore · score 3 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
-- `SQU-73366cd9` **Squarepoint Capital** — [Junior Software Developer (Python)](https://www.squarepoint-capital.com/open-opportunities?id=6033550&gh_jid=6033550)
-  <sub>London, Montreal, Singapore · score 3 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `VIR-79f641e2` **Virtu Financial** — [2027 Internship - FPGA Engineer](https://job-boards.greenhouse.io/virtu/jobs/8638124002)
   <sub>Dublin, Ireland · score 3 · vue le 2026-09-14 · **disparue le 2026-11-10**</sub>
 - `RED-5e80ee21` **3Red Partners** — [Graduate Trader (2027 Incoming Graduate, Full-Time)](https://job-boards.greenhouse.io/3redpartners/jobs/8634612002)
@@ -1241,12 +1223,6 @@ _Mis a jour le 2026-12-04_
   <sub>London · score 2 · vue le 2026-09-14 · **disparue le 2026-09-14**</sub>
 - `SQU-98a3e9b9` **Squarepoint Capital** — [Junior Risk Manager](https://www.squarepoint-capital.com/open-opportunities?id=7013910&gh_jid=7013910)
   <sub>New York, London · score 2 · vue le 2026-09-14 · **disparue le 2026-09-16**</sub>
-- `SQU-f8ffc01a` **Squarepoint Capital** — [Junior Software Developer (C++)](https://www.squarepoint-capital.com/open-opportunities?id=6040731&gh_jid=6040731)
-  <sub>London, Montreal, Singapore · score 2 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
-- `SQU-c40f5025` **Squarepoint Capital** — [Junior Software Developer (KDB+/Q)](https://www.squarepoint-capital.com/open-opportunities?id=6040773&gh_jid=6040773)
-  <sub>London, Montreal, Singapore · score 2 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
-- `SQU-cdba6319` **Squarepoint Capital** — [Junior Discretionary Trader](https://www.squarepoint-capital.com/open-opportunities?id=3851879&gh_jid=3851879)
-  <sub>London, Houston, New York, Singapore · score 2 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `TAN-4aa67015` **Tandem Bank** — [Junior Treasury Analyst](https://job-boards.greenhouse.io/tandemmoneylimited/jobs/8934943002)
   <sub>London, United Kingdom · score 2 · vue le 2026-11-09 · **disparue le 2026-11-11**</sub>
 - `TOG-090b0d69` **Together AI** — [Junior/Senior/Staff Software Engineer, Inference / Compute Infrastructure Engineering](https://job-boards.greenhouse.io/togetherai/jobs/5213322007)
@@ -1261,8 +1237,6 @@ _Mis a jour le 2026-12-04_
   <sub>Paris · score 1 · vue le 2026-09-14 · **disparue le 2026-09-16**</sub>
 - `GRE-97da70db` **G-Research** — [Graduate Machine Learning Engineer](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Graduate-Machine-Learning-Engineer_R3760)
   <sub>London, UK · score 1 · vue le 2026-10-05 · **disparue le 2026-12-03**</sub>
-- `VER-c6841818` **Verkada** — [Technical Support Engineer - Industrial Placement 2027 (12-months)](https://job-boards.greenhouse.io/verkada/jobs/5162206007)
-  <sub>London · score 1 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `ACC-cf9084ea` **Accenture** — [Junior Analyst in Automotive team](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Junior-Analyst-in-Automotive-team_R00364340)
   <sub>lieu non precise · score 0 · vue le 2026-10-14 · **disparue le 2026-11-04**</sub>
 - `ACC-4109edc7` **Accenture** — [Content Moderator (Junior Data Analyst) with Italian](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Krakow-High-5ive-Development/Content-Moderator--Junior-Data-Analyst--with-Italian_R00362250)
@@ -1329,6 +1303,8 @@ _Mis a jour le 2026-12-04_
   <sub>Munich, Germany · score 0 · vue le 2026-09-14 · **disparue le 2026-10-14**</sub>
 - `AWI-59edce1d` **Awin** — [Junior Information Security GRC Analyst - fixed-term (f/m/d)](https://job-boards.greenhouse.io/awin/jobs/7985465003)
   <sub>Berlin, Berlin, Germany; Warsaw, Masovian Voivodeship, Poland · score -1 · vue le 2026-09-14 · **disparue le 2026-09-15**</sub>
+- `CEL-b811d759` **Celonis** — [Associate AI and Data Consultant - Galaxy Graduate Program](https://job-boards.greenhouse.io/celonis/jobs/8209081003?gh_jid=8209081003)
+  <sub>Munich, Germany · score -1 · vue le 2026-11-19 · **disparue le 2026-12-04**</sub>
 - `CLE-946af9ff` **ClearScore Technology Limited** — [Graduate Software Engineer](https://job-boards.eu.greenhouse.io/clearscoretechnologylimited/jobs/4974869101)
   <sub>London, England, United Kingdom · score -1 · vue le 2026-09-14 · **disparue le 2026-09-21**</sub>
 - `FLO-22ae9358` **Flow Traders** — [Graduate Trader](https://job-boards.greenhouse.io/flowtraders/jobs/8064096)
@@ -1361,18 +1337,8 @@ _Mis a jour le 2026-12-04_
   <sub>London - UK2 · score -1 · vue le 2026-09-14 · **disparue le 2026-11-04**</sub>
 - `SQU-9e8e619b` **Squarepoint Capital** — [Graduate Software Developer](https://www.squarepoint-capital.com/open-opportunities?id=6040910&gh_jid=6040910)
   <sub>London, Montreal, Singapore · score -1 · vue le 2026-09-14 · **disparue le 2026-10-06**</sub>
-- `SQU-44757d53` **Squarepoint Capital** — [Graduate Trading Applications Specialist](https://www.squarepoint-capital.com/open-opportunities?id=6100081&gh_jid=6100081)
-  <sub>London, Montreal, New York, Houston, Hong Kong · score -1 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `SQU-e7274b29` **Squarepoint Capital** — [Trading Infrastructure Specialist – Graduate Programme](https://www.squarepoint-capital.com/open-opportunities?id=7757021&gh_jid=7757021)
   <sub>London, Montreal, Hong Kong, New York, Singapore · score -1 · vue le 2026-09-14 · **disparue le 2026-10-23**</sub>
-- `SQU-1084a95c` **Squarepoint Capital** — [Graduate Software Developer](https://www.squarepoint-capital.com/open-opportunities?id=6040910&gh_jid=6040910)
-  <sub>London, Montreal, Singapore, Warsaw · score -1 · vue le 2026-10-06 · **disparue le 2026-11-27**</sub>
-- `SQU-5f636d01` **Squarepoint Capital** — [Trading Infrastructure Specialist – Graduate Program](https://www.squarepoint-capital.com/open-opportunities?id=7757021&gh_jid=7757021)
-  <sub>London, Montreal, Hong Kong, New York, Singapore · score -1 · vue le 2026-10-22 · **disparue le 2026-11-27**</sub>
-- `STR-be51420b` **Stripe** — [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130930)
-  <sub>London · score -1 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
-- `STR-b0f9b2f3` **Stripe** — [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130881)
-  <sub>Dublin · score -1 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `AMU-34f7d1fc` **Amundi** — [Junior Application Support Analyst (Trading) VIE M/F (VIE)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=115467&idOrigine=170287&LCID=1036&offerReference=2026-115467)
   <sub>Dublin · score -2 · vue le 2026-09-16 · **disparue le 2026-10-26**</sub>
 - `HER-98d84071` **HERE** — [Junior Operations Analyst - London](https://job-boards.greenhouse.io/hereio/jobs/8172393)
@@ -1381,10 +1347,10 @@ _Mis a jour le 2026-12-04_
   <sub>Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States · score -2 · vue le 2026-09-14 · **disparue le 2026-10-14**</sub>
 - `PLA-148c769d` **Planet** — [Revenue Operations Analyst - Working Student](https://job-boards.greenhouse.io/planetlabs/jobs/7992927)
   <sub>Berlin, Germany · score -2 · vue le 2026-09-14 · **disparue le 2026-09-15**</sub>
-- `SQU-c73eb882` **Squarepoint Capital** — [Junior Desktop Support Analyst](https://www.squarepoint-capital.com/open-opportunities?id=8067324&gh_jid=8067324)
-  <sub>London and Singapore · score -2 · vue le 2026-09-14 · **disparue le 2026-11-27**</sub>
 - `CAP-74a7f6ae` **Capgemini** — [Graduate Software Engineer - defence and security (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908188101)
   <sub>United Kingdom · score -3 · vue le 2026-10-01 · **disparue le 2026-10-01**</sub>
+- `CEL-10810e2f` **Celonis** — [Associate Deployment Engineer - Galaxy Graduate Program](https://job-boards.greenhouse.io/celonis/jobs/7627719003?gh_jid=7627719003)
+  <sub>Munich, Germany · score -3 · vue le 2026-10-28 · **disparue le 2026-12-04**</sub>
 - `HIT-7a9f2542` **Hitachi** — [Graduate Automation Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stone-Staffordshire-United-Kingdom/Graduate-Automation-Engineer_R0143900)
   <sub>Stone, Staffordshire, United Kingdom · score -3 · vue le 2026-11-05 · **disparue le 2026-11-10**</sub>
 - `IMC-4d691316` **IMC** — [Graduate Software Engineer - Digital Assets](https://job-boards.eu.greenhouse.io/imc/jobs/4932192101)
@@ -1395,8 +1361,6 @@ _Mis a jour le 2026-12-04_
   <sub>Berlin · score -3 · vue le 2026-09-14 · **disparue le 2026-10-16**</sub>
 - `SQU-80948f75` **Squarepoint Capital** — [Junior Software Developer - Front-end](https://www.squarepoint-capital.com/open-opportunities?id=6034447&gh_jid=6034447)
   <sub>London, Montreal · score -3 · vue le 2026-09-14 · **disparue le 2026-10-16**</sub>
-- `SQU-3802674f` **Squarepoint Capital** — [Junior Software Developer - Front-end](https://www.squarepoint-capital.com/open-opportunities?id=6034447&gh_jid=6034447)
-  <sub>London, Montreal, Singapore · score -3 · vue le 2026-10-16 · **disparue le 2026-11-27**</sub>
 - `THO-6332e0dd` **Thomson Reuters** — [Junior Dev Ops Engineer (Graduate) - Reuters Imagen](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-Kingdom-Willingham-Cambridgeshire/Junior-DevOps-Engineer---Reuters-Imagen_JREQ204129)
   <sub>lieu non precise · score -3 · vue le 2026-10-13 · **disparue le 2026-11-11**</sub>
 - `BOE-f817e47d` **Boeing** — [Working student / Werkstudent - Flight Deck / Systems Engineering (m/f/d)](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/DEU---Neu-Isenburg-Germany/Working-student---Werkstudent---Flight-Deck---Systems-Engineering--m-f-d-_JR2026527927)
@@ -1411,8 +1375,6 @@ _Mis a jour le 2026-12-04_
   <sub>Pfäffikon, Switzerland · score -4 · vue le 2026-09-14 · **disparue le 2026-09-16**</sub>
 - `OCA-c7fef117` **Ocado Group** — [Hardware Engineering Graduate - Robotics & Automation 2027](https://careers.ocadogroup.com/jobs/details?gh_jid=5036245101&gh_jid=5036245101)
   <sub>Hatfield, United Kingdom · score -4 · vue le 2026-11-18 · **disparue le 2026-12-04**</sub>
-- `STR-56df9fcc` **Stripe** — [Security Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8257892)
-  <sub>Dublin · score -4 · vue le 2026-10-07 · **disparue le 2026-11-27**</sub>
 - `THO-11df6fd2` **Thomson Reuters** — [Junior DevOps Engineer - Reuters Imagen](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-Kingdom-Willingham-Cambridgeshire/Junior-DevOps-Engineer---Reuters-Imagen_JREQ204129)
   <sub>lieu non precise · score -4 · vue le 2026-10-08 · **disparue le 2026-10-13**</sub>
 - `IMC-2992f717` **IMC** — [Graduate Hardware Engineer](https://job-boards.eu.greenhouse.io/imc/jobs/4975740101)
