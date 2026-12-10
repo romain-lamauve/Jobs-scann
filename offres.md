@@ -1,8 +1,8 @@
 # Offres pertinentes
 
-_Mis a jour le 2026-12-09_
+_Mis a jour le 2026-12-10_
 
-🟢 0 | 🔵 2 | ⚪ 125 | 🟣 9 | 🔴 670 | ⚫ 16
+🟢 0 | 🔵 2 | ⚪ 122 | 🟣 9 | 🔴 673 | ⚫ 16
 
 ## 🔵 Postule - en attente (2)
 
@@ -11,7 +11,7 @@ _Mis a jour le 2026-12-09_
 - `JUM-0a9dc47b` **Jump Trading** — [Campus Quantitative Researcher (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8010307)
   <sub>London; Amsterdam · score 17 · vue le 2026-09-14</sub>
 
-## ⚪ A traiter (56) — 69 autres sous le seuil de score 5
+## ⚪ A traiter (55) — 67 autres sous le seuil de score 5
 
 - `HUD-16a90135` **Hudson River Trading** — [Algorithm Development (Quant Research & Trading) Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062)
   <sub>London, United Kingdom; Singapore · score 23 · vue le 2026-11-11</sub>
@@ -37,8 +37,6 @@ _Mis a jour le 2026-12-09_
   <sub>Paris · score 9 · vue le 2026-10-08</sub>
 - `AMU-93fe45a1` **Amundi** — [Stage Data Science H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=115486&idOrigine=170287&LCID=1036&offerReference=2026-115486)
   <sub>Paris · score 9 · vue le 2026-09-16</sub>
-- `AMU-4bd344e9` **Amundi** — [Stage - Data Scientist H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118061&idOrigine=170287&LCID=1036&offerReference=2026-118061)
-  <sub>Paris 75015 · score 9 · vue le 2026-12-07</sub>
 - `GRA-506dbff9` **Graphcore** — [AI Technology PhD Research Internship](https://job-boards.greenhouse.io/graphcore/jobs/8894738002)
   <sub>Bristol, UK; Cambridge, UK; London, UK · score 9 · vue le 2026-10-20</sub>
 - `AMU-6e0cd616` **Amundi** — [Stage - Ingénieur en développement logiciel H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118070&idOrigine=170287&LCID=1036&offerReference=2026-118070)
@@ -147,7 +145,7 @@ _Mis a jour le 2026-12-09_
 - `GEN-28b06312` **Geneva Trading** — [Graduate Junior Discretionary Trader - Dublin](https://job-boards.greenhouse.io/genevatrading/jobs/5235738007)
   <sub>Dublin Ireland Office · score -1 · vue le 2026-09-14</sub>
 
-## 🔴 Mort (refus, offre fermee) (670)
+## 🔴 Mort (refus, offre fermee) (673)
 
 - `QUB-55413fa5` **Qube Research & Technologies** — [2027 - Internship, Quantitative Research and Trading](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002)
   <sub>Aarhus, Budapest, Dubai, Geneva, London, Paris, Zurich · score 25 · vue le 2026-09-14 · **disparue le 2026-10-06**</sub>
@@ -158,7 +156,7 @@ _Mis a jour le 2026-12-09_
 - `HUD-93ff605a` **Hudson River Trading** — [Algorithm Development (Quant Research & Trading) PhD Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837)
   <sub>London, United Kingdom; New York, NY, United States; Singapore · score 23 · vue le 2026-09-14</sub>
 - `WOR-e4daaf3d` **WorldQuant** — [Quantitative Research Internship 2027](https://job-boards.greenhouse.io/worldquant/jobs/4393652006)
-  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 92 j** · **disparue le 2026-09-24**</sub>
+  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 93 j** · **disparue le 2026-09-24**</sub>
 - `POI-f72c7330` **Point72** — [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002)
   <sub>London, Paris, Hong Kong, Tokyo · score 22 · vue le 2026-09-14 · **disparue le 2026-12-09**</sub>
 - `SQU-3e49c19b` **Squarepoint Capital** — [Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853)
@@ -413,6 +411,8 @@ _Mis a jour le 2026-12-09_
   <sub>Paris Area · score 9 · vue le 2026-10-07 · **disparue le 2026-10-09**</sub>
 - `AIR-ea1a82af` **Airbus** — [STAGE 2027 Recherches documentaires sur le web / production d'OSINT (h/f) »](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027-Recherches-documentaires-sur-le-web--h-f---_JR10445233)
   <sub>Paris Area · score 9 · vue le 2026-11-16 · **disparue le 2026-11-17**</sub>
+- `AMU-4bd344e9` **Amundi** — [Stage - Data Scientist H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118061&idOrigine=170287&LCID=1036&offerReference=2026-118061)
+  <sub>Paris 75015 · score 9 · vue le 2026-12-07 · **disparue le 2026-12-10**</sub>
 - `ART-31fde923` **Artefact** — [Stage Data Scientist - Paris (H/F/X)](https://job-boards.greenhouse.io/artefact/jobs/8785269002)
   <sub>9th arrondissement of Paris, 75009, Paris, France · score 9 · vue le 2026-09-14 · **disparue le 2026-09-22**</sub>
 - `CIT-ef30f62a` **Citi** — [Markets, Quantitative Analysis, Off Cycle Placement , London, UK, 2027](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Markets--Quantitative-Analysis--Off-Cycle-Placement---London--UK--2027_26987134)
@@ -1025,6 +1025,8 @@ _Mis a jour le 2026-12-09_
   <sub>Berlin, Germany · score 4 · vue le 2026-09-14 · **disparue le 2026-09-21**</sub>
 - `ENG-eba17afd` **Engelhart** — [Weather Analytics Internship Program](https://job-boards.greenhouse.io/engelhart/jobs/8195177)
   <sub>Berlin, Germany · score 4 · vue le 2026-09-14 · **disparue le 2026-09-21**</sub>
+- `ENG-ed1a7ef4` **Engelhart** — [Data Engineer Intern (sandwich placement year)](https://job-boards.greenhouse.io/engelhart/jobs/8430171)
+  <sub>London, United Kingdom · score 4 · vue le 2026-12-02 · **disparue le 2026-12-10**</sub>
 - `ENG-2e550238` **Engelhart** — [Trading Operations Intern (sandwich placement year)](https://job-boards.greenhouse.io/engelhart/jobs/8429802)
   <sub>London, United Kingdom · score 4 · vue le 2026-12-02 · **disparue le 2026-12-07**</sub>
 - `EUR-31b79411` **Euronext** — [Risk and Compliance Transformation - intern](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Risk-and-Compliance-Transformation---intern_R28132-1)
@@ -1277,6 +1279,8 @@ _Mis a jour le 2026-12-09_
   <sub>Germany, Wuerselen · score 2 · vue le 2026-11-25 · **disparue le 2026-11-26**</sub>
 - `NVI-6f649543` **NVIDIA** — [Software Engineer Intern - Test Infrastructure](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593)
   <sub>Germany, Wuerselen · score 2 · vue le 2026-11-30 · **disparue le 2026-12-03**</sub>
+- `NAV-dd218c55` **Navan** — [Junior Backend Software Engineer](https://navan.com/careers/openings?gh_jid=8336673)
+  <sub>London, UK · score 2 · vue le 2026-11-02 · **disparue le 2026-12-10**</sub>
 - `OCT-b0436099` **Octus** — [Junior Credit Analyst - Private Credit](https://job-boards.greenhouse.io/octus/jobs/5238800007)
   <sub>London, England, United Kingdom · score 2 · vue le 2026-09-23 · **disparue le 2026-11-18**</sub>
 - `OGI-9e908fa5` **Ogilvy** — [Junior Commercial Analyst](https://www.ogilvy.com/careers/4760118005?gh_jid=4760118005)
