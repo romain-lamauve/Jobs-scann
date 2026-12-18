@@ -2,9 +2,9 @@
 
 _Mis a jour le 2026-12-18_
 
-🟢 0 | 🔵 0 | ⚪ 66 | 🟣 9 | 🔴 751 | ⚫ 16
+🟢 0 | 🔵 0 | ⚪ 63 | 🟣 9 | 🔴 754 | ⚫ 16
 
-## ⚪ A traiter (28) — 38 autres sous le seuil de score 5
+## ⚪ A traiter (27) — 36 autres sous le seuil de score 5
 
 - `ALI-b600690a` **AlixPartners** — [AI & Data – Intern](https://www.alixpartners.com/careers/7537505003?gh_jid=7537505003)
   <sub>Paris · score 9 · vue le 2026-10-08</sub>
@@ -16,8 +16,6 @@ _Mis a jour le 2026-12-18_
   <sub>Paris · score 8 · vue le 2026-12-14</sub>
 - `CRE-a36594fa` **Credit Agricole CIB** — [Développeur C# H/F – FO Booking  Risk - Non Linear IT H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=109924&idOrigine=1533&LCID=1036&offerReference=2026-109924)
   <sub>Montrouge · score 8 · vue le 2026-09-17</sub>
-- `CRE-874064da` **Credit Agricole CIB** — [Data analyst Cash Management H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=110866&idOrigine=1533&LCID=1036&offerReference=2026-110866)
-  <sub>Saint-Quentin en Yvelines · score 8 · vue le 2026-09-18</sub>
 - `CRE-6a315255` **Credit Agricole CIB** — [Développeur Logiciel & Assurance Qualité H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117512&idOrigine=1533&LCID=1036&offerReference=2026-117512)
   <sub>Saint-Quentin-en-Yvelines · score 8 · vue le 2026-11-17</sub>
 - `DRW-b9ac8f17` **DRW** — [Quantitative Trading Analyst Intern](https://job-boards.greenhouse.io/drweng/jobs/7957243)
@@ -84,7 +82,7 @@ _Mis a jour le 2026-12-18_
 - `GEN-28b06312` **Geneva Trading** — [Graduate Junior Discretionary Trader - Dublin](https://job-boards.greenhouse.io/genevatrading/jobs/5235738007)
   <sub>Dublin Ireland Office · score -1 · vue le 2026-09-14 · **disparue le 2026-12-18**</sub>
 
-## 🔴 Mort (refus, offre fermee) (751)
+## 🔴 Mort (refus, offre fermee) (754)
 
 - `JUM-025cd239` **Jump Trading** — [Campus Quantitative Researcher (M1/M2 Intern)](https://www.jumptrading.com/hr/job?gh_jid=8059384)
   <sub>London; Paris · score 25 · vue le 2026-09-14 · **disparue le 2026-12-18**</sub>
@@ -552,6 +550,8 @@ _Mis a jour le 2026-12-18_
   <sub>Saint-Quentin en Yvelines · score 8 · vue le 2026-09-18 · **disparue le 2026-12-01**</sub>
 - `CRE-c4aad913` **Credit Agricole CIB** — [Analyste Financier IT (FinOps) H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=111295&idOrigine=1533&LCID=1036&offerReference=2026-111295)
   <sub>Montrouge · score 8 · vue le 2026-09-18 · **disparue le 2026-09-21**</sub>
+- `CRE-874064da` **Credit Agricole CIB** — [Data analyst Cash Management H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=110866&idOrigine=1533&LCID=1036&offerReference=2026-110866)
+  <sub>Saint-Quentin en Yvelines · score 8 · vue le 2026-09-18 · **disparue le 2026-12-18**</sub>
 - `CRE-34351375` **Credit Agricole CIB** — [Analyste Coverage - Large French Corporates H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=115325&idOrigine=1533&LCID=1036&offerReference=2026-115325)
   <sub>Montrouge · score 8 · vue le 2026-09-18 · **disparue le 2026-12-11**</sub>
 - `CRE-fb92a5a8` **Credit Agricole CIB** — [Analyste - Environmental Transition Group H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=115681&idOrigine=1533&LCID=1036&offerReference=2026-115681)
@@ -1016,6 +1016,8 @@ _Mis a jour le 2026-12-18_
   <sub>17th Floor, 5 Aldermanbury Square, London, EC2V 7HR · score 4 · vue le 2026-11-26 · **disparue le 2026-11-27**</sub>
 - `ART-1318404b` **Artefact** — [AI Applied Engineer Intern](https://job-boards.greenhouse.io/artefact/jobs/8984714002)
   <sub>Lausanne, Vaud, Switzerland; Zürich, Switzerland · score 4 · vue le 2026-12-14 · **disparue le 2026-12-16**</sub>
+- `ART-2be5ce83` **Artefact** — [Junior Applied AI Engineer (m/w/d)](https://job-boards.greenhouse.io/artefact/jobs/8988154002)
+  <sub>Berlin, Berlin, Germany; Hamburg, Hamburg, Germany; München, Bavaria, Germany · score 4 · vue le 2026-12-16 · **disparue le 2026-12-18**</sub>
 - `AUT-8563201f` **Auterion** — [Electronics Engineering Intern](https://auterion.com/company/careers-open-position/8813576002?gh_jid=8813576002)
   <sub>Zurich, Switzerland · score 4 · vue le 2026-09-16 · **disparue le 2026-11-24**</sub>
 - `CEL-6efa6710` **Celonis** — [Intern Deployment Engineer - Data & AI](https://job-boards.greenhouse.io/celonis/jobs/7986440003?gh_jid=7986440003)
@@ -1146,6 +1148,8 @@ _Mis a jour le 2026-12-18_
   <sub>Luxembourg · score 3 · vue le 2026-10-22 · **disparue le 2026-10-27**</sub>
 - `AMU-874a803f` **Amundi** — [STAGE – Finance Data Management Officer (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117058&idOrigine=170287&LCID=1036&offerReference=2026-117058)
   <sub>Luxembourg · score 3 · vue le 2026-11-03 · **disparue le 2026-12-04**</sub>
+- `AMU-bf21ebe7` **Amundi** — [STAGE - Data Management - FUND CHANNEL H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117848&idOrigine=170287&LCID=1036&offerReference=2026-117848)
+  <sub>Luxembourg · score 3 · vue le 2026-11-27 · **disparue le 2026-12-18**</sub>
 - `AND-f09e1f40` **Anduril Industries** — [2027 Hardware Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5231555007?gh_jid=5231555007)
   <sub>Dublin, Dublin, Ireland · score 3 · vue le 2026-09-14 · **disparue le 2026-09-23**</sub>
 - `CIT-64c43c1c` **Citi** — [Citi Global Wealth, Summer Analyst, Bertrange - Luxembourg 2027](https://citi.wd5.myworkdayjobs.com/2/job/Bertrange--Luxembourg/Citi-Global-Wealth--Summer-Analyst--Bertrange---Luxembourg-2027_26994961)
