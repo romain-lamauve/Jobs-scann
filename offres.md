@@ -2,22 +2,12 @@
 
 _Mis a jour le 2026-12-18_
 
-🟢 0 | 🔵 0 | ⚪ 63 | 🟣 9 | 🔴 754 | ⚫ 16
+🟢 0 | 🔵 0 | ⚪ 57 | 🟣 9 | 🔴 760 | ⚫ 16
 
-## ⚪ A traiter (27) — 36 autres sous le seuil de score 5
+## ⚪ A traiter (22) — 35 autres sous le seuil de score 5
 
 - `ALI-b600690a` **AlixPartners** — [AI & Data – Intern](https://www.alixpartners.com/careers/7537505003?gh_jid=7537505003)
   <sub>Paris · score 9 · vue le 2026-10-08</sub>
-- `AMU-896cd346` **Amundi** — [Stage - Analyste Multigestion Private Equity H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118304&idOrigine=170287&LCID=1036&offerReference=2026-118304)
-  <sub>Paris · score 8 · vue le 2026-10-29</sub>
-- `AMU-570692c0` **Amundi** — [Stage - Assistant Architecte & Développeur solution de pilotage SI Amundi H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117474&idOrigine=170287&LCID=1036&offerReference=2026-117474)
-  <sub>Paris · score 8 · vue le 2026-11-16</sub>
-- `AMU-17a7431b` **Amundi** — [Stage - Suivi de valorisation des dérivés OTC et amélioration des contrôles H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118271&idOrigine=170287&LCID=1036&offerReference=2026-118271)
-  <sub>Paris · score 8 · vue le 2026-12-14</sub>
-- `CRE-a36594fa` **Credit Agricole CIB** — [Développeur C# H/F – FO Booking  Risk - Non Linear IT H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=109924&idOrigine=1533&LCID=1036&offerReference=2026-109924)
-  <sub>Montrouge · score 8 · vue le 2026-09-17</sub>
-- `CRE-6a315255` **Credit Agricole CIB** — [Développeur Logiciel & Assurance Qualité H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117512&idOrigine=1533&LCID=1036&offerReference=2026-117512)
-  <sub>Saint-Quentin-en-Yvelines · score 8 · vue le 2026-11-17</sub>
 - `DRW-b9ac8f17` **DRW** — [Quantitative Trading Analyst Intern](https://job-boards.greenhouse.io/drweng/jobs/7957243)
   <sub>London · score 8 · vue le 2026-09-14</sub>
 - `CAP-17455b47` **Capgemini** — [AI Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995820101)
@@ -82,7 +72,7 @@ _Mis a jour le 2026-12-18_
 - `GEN-28b06312` **Geneva Trading** — [Graduate Junior Discretionary Trader - Dublin](https://job-boards.greenhouse.io/genevatrading/jobs/5235738007)
   <sub>Dublin Ireland Office · score -1 · vue le 2026-09-14 · **disparue le 2026-12-18**</sub>
 
-## 🔴 Mort (refus, offre fermee) (754)
+## 🔴 Mort (refus, offre fermee) (760)
 
 - `JUM-025cd239` **Jump Trading** — [Campus Quantitative Researcher (M1/M2 Intern)](https://www.jumptrading.com/hr/job?gh_jid=8059384)
   <sub>London; Paris · score 25 · vue le 2026-09-14 · **disparue le 2026-12-18**</sub>
@@ -498,6 +488,8 @@ _Mis a jour le 2026-12-18_
   <sub>Paris · score 8 · vue le 2026-10-26 · **disparue le 2026-11-09**</sub>
 - `AMU-95d2ff15` **Amundi** — [Stage - Assistant Trading Agreement Facilitation H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=116970&idOrigine=170287&LCID=1036&offerReference=2026-116970)
   <sub>Paris · score 8 · vue le 2026-10-29 · **disparue le 2026-11-03**</sub>
+- `AMU-896cd346` **Amundi** — [Stage - Analyste Multigestion Private Equity H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118304&idOrigine=170287&LCID=1036&offerReference=2026-118304)
+  <sub>Paris · score 8 · vue le 2026-10-29 · **disparue le 2026-12-18**</sub>
 - `AMU-0f4e2dd7` **Amundi** — [Stage - Analyste SCPI H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=115301&idOrigine=170287&LCID=1036&offerReference=2026-115301)
   <sub>Paris · score 8 · vue le 2026-10-30 · **disparue le 2026-11-04**</sub>
 - `AMU-e24ef6e3` **Amundi** — [Stage Data & Insight Dashboard Assistant H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117044&idOrigine=170287&LCID=1036&offerReference=2026-117044)
@@ -506,6 +498,8 @@ _Mis a jour le 2026-12-18_
   <sub>Paris 15 éme · score 8 · vue le 2026-11-09 · **disparue le 2026-11-16**</sub>
 - `AMU-c384ba34` **Amundi** — [Stage - Financial Controller and analyst Trading H/F H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117409&idOrigine=170287&LCID=1036&offerReference=2026-117409)
   <sub>Paris · score 8 · vue le 2026-11-12 · **disparue le 2026-11-16**</sub>
+- `AMU-570692c0` **Amundi** — [Stage - Assistant Architecte & Développeur solution de pilotage SI Amundi H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117474&idOrigine=170287&LCID=1036&offerReference=2026-117474)
+  <sub>Paris · score 8 · vue le 2026-11-16 · **disparue le 2026-12-18**</sub>
 - `AMU-a70bbd04` **Amundi** — [Stage - Expertise applicatif Front Office - Commando Asset Management Software H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117696&idOrigine=170287&LCID=1036&offerReference=2026-117696)
   <sub>Paris · score 8 · vue le 2026-11-23 · **disparue le 2026-11-26**</sub>
 - `AMU-f0510fb0` **Amundi** — [Stage – Business Analyst MOA Gestion & IT Front office project H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117695&idOrigine=170287&LCID=1036&offerReference=2026-117695)
@@ -518,6 +512,8 @@ _Mis a jour le 2026-12-18_
   <sub>Paris · score 8 · vue le 2026-12-11 · **disparue le 2026-12-16**</sub>
 - `AMU-9cd8aff5` **Amundi** — [Stage - Ingénieur logiciel en intelligence artificielle H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118216&idOrigine=170287&LCID=1036&offerReference=2026-118216)
   <sub>Paris · score 8 · vue le 2026-12-11 · **disparue le 2026-12-16**</sub>
+- `AMU-17a7431b` **Amundi** — [Stage - Suivi de valorisation des dérivés OTC et amélioration des contrôles H/F (Stage)](https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118271&idOrigine=170287&LCID=1036&offerReference=2026-118271)
+  <sub>Paris · score 8 · vue le 2026-12-14 · **disparue le 2026-12-18**</sub>
 - `ART-c489f579` **Artefact** — [Stage Data Analyst - Paris (H/F/X)](https://job-boards.greenhouse.io/artefact/jobs/8795537002)
   <sub>9th arrondissement of Paris, 75009, Paris, France · score 8 · vue le 2026-09-14 · **disparue le 2026-09-28**</sub>
 - `ART-4de8586c` **Artefact** — [Stage Data Consultant - Paris - H/F/X](https://job-boards.greenhouse.io/artefact/jobs/8785408002)
@@ -540,6 +536,8 @@ _Mis a jour le 2026-12-18_
   <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-09-29**</sub>
 - `CRE-53ce9635` **Credit Agricole CIB** — [Analyste Risque de Crédit - Financement de Projets Renouvelables & Infrastructures H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=115622&idOrigine=1533&LCID=1036&offerReference=2026-115622)
   <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-09-29**</sub>
+- `CRE-a36594fa` **Credit Agricole CIB** — [Développeur C# H/F – FO Booking  Risk - Non Linear IT H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=109924&idOrigine=1533&LCID=1036&offerReference=2026-109924)
+  <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-12-18**</sub>
 - `CRE-a6803d7c` **Credit Agricole CIB** — [Développeur(euse) C# H/F – FO Booking  Risk - Non Linear IT H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=108774&idOrigine=1533&LCID=1036&offerReference=2026-108774)
   <sub>Montrouge · score 8 · vue le 2026-09-17 · **disparue le 2026-10-16**</sub>
 - `CRE-53c49a6c` **Credit Agricole CIB** — [Analyste Risques ESG - Capital Naturel H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=115643&idOrigine=1533&LCID=1036&offerReference=2026-115643)
@@ -640,6 +638,8 @@ _Mis a jour le 2026-12-18_
   <sub>Montrouge · score 8 · vue le 2026-11-10 · **disparue le 2026-11-12**</sub>
 - `CRE-e1c29d8b` **Credit Agricole CIB** — [Assistant Data IPV Equity H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117434&idOrigine=1533&LCID=1036&offerReference=2026-117434)
   <sub>Montrouge · score 8 · vue le 2026-11-13 · **disparue le 2026-11-26**</sub>
+- `CRE-6a315255` **Credit Agricole CIB** — [Développeur Logiciel & Assurance Qualité H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117512&idOrigine=1533&LCID=1036&offerReference=2026-117512)
+  <sub>Saint-Quentin-en-Yvelines · score 8 · vue le 2026-11-17 · **disparue le 2026-12-18**</sub>
 - `CRE-b89af6a0` **Credit Agricole CIB** — [Analyste IT Commando Fixed Income (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117508&idOrigine=1533&LCID=1036&offerReference=2026-117508)
   <sub>Montrouge · score 8 · vue le 2026-11-17 · **disparue le 2026-12-04**</sub>
 - `CRE-1a45ffda` **Credit Agricole CIB** — [Analyste Corporate Loan Origination H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=117546&idOrigine=1533&LCID=1036&offerReference=2026-117546)
@@ -1040,6 +1040,8 @@ _Mis a jour le 2026-12-18_
   <sub>London  United Kingdom · score 4 · vue le 2026-11-23 · **disparue le 2026-11-25**</sub>
 - `CRE-733e87ee` **Credit Agricole CIB** — [Développeur DevOps H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=116007&idOrigine=1533&LCID=1036&offerReference=2026-116007)
   <sub>Montrouge · score 4 · vue le 2026-09-23 · **disparue le 2026-10-19**</sub>
+- `CRE-6dad7f0c` **Credit Agricole CIB** — [Analyste Support IT Pré-Trade H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=116571&idOrigine=1533&LCID=1036&offerReference=2026-116571)
+  <sub>Montrouge · score 4 · vue le 2026-10-16 · **disparue le 2026-12-18**</sub>
 - `CRE-fdfbf05b` **Credit Agricole CIB** — [Développeur(euse) C++ DevOps H/F (Stage)](https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=118235&idOrigine=1533&LCID=1036&offerReference=2026-118235)
   <sub>Montrouge · score 4 · vue le 2026-12-11 · **disparue le 2026-12-16**</sub>
 - `DIA-29161074` **Dialectic** — [Data / ML / AI Intern](https://job-boards.eu.greenhouse.io/dialecticch/jobs/4672644101)
