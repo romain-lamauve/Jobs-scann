@@ -1,11 +1,17 @@
 # Offres pertinentes
 
-_Mis a jour le 2026-12-18_
+_Mis a jour le 2026-12-21_
 
-🟢 0 | 🔵 0 | ⚪ 57 | 🟣 9 | 🔴 760 | ⚫ 16
+🟢 0 | 🔵 0 | ⚪ 59 | 🟣 9 | 🔴 761 | ⚫ 16
 
-## ⚪ A traiter (22) — 35 autres sous le seuil de score 5
+## ⚪ A traiter (25) — 34 autres sous le seuil de score 5
 
+- `JPM-ecda2545` **JPMorgan Chase** — [2027 Applied Research Internship - Associate Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817824)
+  <sub>LONDON, United Kingdom · score 10 · vue le 2026-12-21</sub>
+- `JPM-cc71c4d7` **JPMorgan Chase intern** — [2027 Applied Research Internship - Associate Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817824)
+  <sub>LONDON, United Kingdom · score 10 · vue le 2026-12-21</sub>
+- `JPM-5335ab00` **JPMorgan Chase quant** — [2027 Applied Research Internship - Associate Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817824)
+  <sub>LONDON, United Kingdom · score 10 · vue le 2026-12-21</sub>
 - `ALI-b600690a` **AlixPartners** — [AI & Data – Intern](https://www.alixpartners.com/careers/7537505003?gh_jid=7537505003)
   <sub>Paris · score 9 · vue le 2026-10-08</sub>
 - `DRW-b9ac8f17` **DRW** — [Quantitative Trading Analyst Intern](https://job-boards.greenhouse.io/drweng/jobs/7957243)
@@ -72,7 +78,7 @@ _Mis a jour le 2026-12-18_
 - `GEN-28b06312` **Geneva Trading** — [Graduate Junior Discretionary Trader - Dublin](https://job-boards.greenhouse.io/genevatrading/jobs/5235738007)
   <sub>Dublin Ireland Office · score -1 · vue le 2026-09-14 · **disparue le 2026-12-18**</sub>
 
-## 🔴 Mort (refus, offre fermee) (760)
+## 🔴 Mort (refus, offre fermee) (761)
 
 - `JUM-025cd239` **Jump Trading** — [Campus Quantitative Researcher (M1/M2 Intern)](https://www.jumptrading.com/hr/job?gh_jid=8059384)
   <sub>London; Paris · score 25 · vue le 2026-09-14 · **disparue le 2026-12-18**</sub>
@@ -87,7 +93,7 @@ _Mis a jour le 2026-12-18_
 - `HUD-16a90135` **Hudson River Trading** — [Algorithm Development (Quant Research & Trading) Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062)
   <sub>London, United Kingdom; Singapore · score 23 · vue le 2026-11-11 · **disparue le 2026-12-18**</sub>
 - `WOR-e4daaf3d` **WorldQuant** — [Quantitative Research Internship 2027](https://job-boards.greenhouse.io/worldquant/jobs/4393652006)
-  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 101 j** · **disparue le 2026-09-24**</sub>
+  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 104 j** · **disparue le 2026-09-24**</sub>
 - `POI-f72c7330` **Point72** — [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002)
   <sub>London, Paris, Hong Kong, Tokyo · score 22 · vue le 2026-09-14 · **disparue le 2026-12-17**</sub>
 - `SQU-3e49c19b` **Squarepoint Capital** — [Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853)
@@ -1594,6 +1600,8 @@ _Mis a jour le 2026-12-18_
   <sub>Amsterdam · score -5 · vue le 2026-09-14 · **disparue le 2026-12-16**</sub>
 - `THO-65584155` **Thomson Reuters** — [Junior Web Developer](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Bengaluru-Karnataka/Junior-Web-Developer_JREQ203099-1)
   <sub>lieu non precise · score -5 · vue le 2026-09-24 · **disparue le 2026-09-28**</sub>
+- `AXI-38acd573` **Axiom** — [People Operations Analyst (Graduate Opportunity)](https://www.axiomlaw.com/careers/headquarters/available-positions?job=8984942002&gh_jid=8984942002)
+  <sub>Belfast, Northern Ireland, United Kingdom · score -7 · vue le 2026-12-14 · **disparue le 2026-12-21**</sub>
 
 ## ⚫ Ignore (16)
 
