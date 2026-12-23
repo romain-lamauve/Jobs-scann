@@ -1,15 +1,15 @@
 # Offres pertinentes
 
-_Mis a jour le 2026-12-22_
+_Mis a jour le 2026-12-23_
 
-🟢 0 | 🔵 1 | ⚪ 96 | 🟣 9 | 🔴 726 | ⚫ 16
+🟢 0 | 🔵 1 | ⚪ 94 | 🟣 9 | 🔴 728 | ⚫ 16
 
 ## 🔵 Postule - en attente (1)
 
 - `JUM-025cd239` **Jump Trading** — [Campus Quantitative Researcher (M1/M2 Intern)](https://www.jumptrading.com/hr/job?gh_jid=8059384)
   <sub>London; Paris · score 25 · vue le 2026-09-14</sub>
 
-## ⚪ A traiter (37) — 59 autres sous le seuil de score 5
+## ⚪ A traiter (37) — 57 autres sous le seuil de score 5
 
 - `HUD-16a90135` **Hudson River Trading** — [Algorithm Development (Quant Research & Trading) Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062)
   <sub>London, United Kingdom; Singapore · score 23 · vue le 2026-11-11</sub>
@@ -107,7 +107,7 @@ _Mis a jour le 2026-12-22_
 - `GEN-28b06312` **Geneva Trading** — [Graduate Junior Discretionary Trader - Dublin](https://job-boards.greenhouse.io/genevatrading/jobs/5235738007)
   <sub>Dublin Ireland Office · score -1 · vue le 2026-09-14</sub>
 
-## 🔴 Mort (refus, offre fermee) (726)
+## 🔴 Mort (refus, offre fermee) (728)
 
 - `QUB-55413fa5` **Qube Research & Technologies** — [2027 - Internship, Quantitative Research and Trading](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002)
   <sub>Aarhus, Budapest, Dubai, Geneva, London, Paris, Zurich · score 25 · vue le 2026-09-14 · **disparue le 2026-10-06**</sub>
@@ -118,7 +118,7 @@ _Mis a jour le 2026-12-22_
 - `HUD-93ff605a` **Hudson River Trading** — [Algorithm Development (Quant Research & Trading) PhD Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837)
   <sub>London, United Kingdom; New York, NY, United States; Singapore · score 23 · vue le 2026-09-14</sub>
 - `WOR-e4daaf3d` **WorldQuant** — [Quantitative Research Internship 2027](https://job-boards.greenhouse.io/worldquant/jobs/4393652006)
-  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 105 j** · **disparue le 2026-09-24**</sub>
+  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 106 j** · **disparue le 2026-09-24**</sub>
 - `POI-f72c7330` **Point72** — [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002)
   <sub>London, Paris, Hong Kong, Tokyo · score 22 · vue le 2026-09-14 · **disparue le 2026-12-22**</sub>
 - `SQU-3e49c19b` **Squarepoint Capital** — [Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853)
@@ -1175,6 +1175,8 @@ _Mis a jour le 2026-12-22_
   <sub>Paris · score 3 · vue le 2026-10-13 · **disparue le 2026-10-14**</sub>
 - `CRI-6a438f2b` **Criteo** — [Site Reliability Engineer Intern](https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Paris/DevOps-Engineer-Intern_r13378)
   <sub>Paris · score 3 · vue le 2026-10-14 · **disparue le 2026-11-13**</sub>
+- `FOS-615a510c` **Fospha** — [Junior Data Scientist](https://job-boards.greenhouse.io/fosphamarketing/jobs/8143897)
+  <sub>London · score 3 · vue le 2026-09-14 · **disparue le 2026-12-23**</sub>
 - `GUN-8a85e3b3` **Gunvor** — [Graduate Program – Quantitative Analysis](https://gunvor.wd3.myworkdayjobs.com/Gunvor_Careers/job/Geneva/Graduate-Program---Quantitative-Analysis_JR102789-1)
   <sub>Geneva · score 3 · vue le 2026-09-14 · **disparue le 2026-10-12**</sub>
 - `PIM-ce0e3f22` **PIMCO** — [2027 Summer Intern - Trade Support Analyst, EMEA](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Dublin-IRL/XMLNAME-2027-Summer-Intern---Trade-Support-Analyst--EMEA_R106799)
@@ -1251,6 +1253,8 @@ _Mis a jour le 2026-12-22_
   <sub>Berlin, Germany · score 2 · vue le 2026-11-02 · **disparue le 2026-11-23**</sub>
 - `DEU-6106abca` **Deutsche Bank** — [DWS Liquidity Risk Intern](https://db.wd3.myworkdayjobs.com/DWSWebsite/job/Luxembourg-2-Blvd-K-Adenauer/DWS-Liquidity-Risk-Intern_R0446573)
   <sub>Luxembourg 2 Blvd K. Adenauer · score 2 · vue le 2026-09-14 · **disparue le 2026-09-16**</sub>
+- `DRO-67245b87` **Dropbox** — [Global Collections Analyst Intern](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857)
+  <sub>Remote - Ireland · score 2 · vue le 2026-12-11 · **disparue le 2026-12-23**</sub>
 - `EUR-486b1617` **Euronext** — [Index Structurer (VIE)](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/London/Index-Structurer--VIE-_R27226)
   <sub>London · score 2 · vue le 2026-09-14 · **disparue le 2026-09-16**</sub>
 - `FTI-18683f3b` **FTI Consulting** — [2027 Graduate Scheme, Data, Tech & Transformation](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/London-United-Kingdom/ET-2027---Graduate-Scheme--Data--Tech---Transformation_JR260761)
