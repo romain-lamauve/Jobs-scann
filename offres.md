@@ -1,6 +1,6 @@
 # Offres pertinentes
 
-_Mis a jour le 2026-12-23_
+_Mis a jour le 2026-12-24_
 
 🟢 0 | 🔵 0 | ⚪ 55 | 🟣 9 | 🔴 768 | ⚫ 16
 
@@ -89,7 +89,7 @@ _Mis a jour le 2026-12-23_
 - `MAN-f36deb10` **Man Group** — [2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101)
   <sub>London · score 23 · vue le 2026-12-21 · **disparue le 2026-12-23**</sub>
 - `WOR-e4daaf3d` **WorldQuant** — [Quantitative Research Internship 2027](https://job-boards.greenhouse.io/worldquant/jobs/4393652006)
-  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 106 j** · **disparue le 2026-09-24**</sub>
+  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 107 j** · **disparue le 2026-09-24**</sub>
 - `POI-f72c7330` **Point72** — [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002)
   <sub>London, Paris, Hong Kong, Tokyo · score 22 · vue le 2026-09-14 · **disparue le 2026-12-22**</sub>
 - `SQU-3e49c19b` **Squarepoint Capital** — [Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853)
