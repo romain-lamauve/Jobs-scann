@@ -2,9 +2,9 @@
 
 _Mis a jour le 2026-12-29_
 
-🟢 0 | 🔵 0 | ⚪ 62 | 🟣 9 | 🔴 762 | ⚫ 16
+🟢 0 | 🔵 0 | ⚪ 61 | 🟣 9 | 🔴 763 | ⚫ 16
 
-## ⚪ A traiter (26) — 36 autres sous le seuil de score 5
+## ⚪ A traiter (26) — 35 autres sous le seuil de score 5
 
 - `GRE-41d843b8` **G-Research** — [Quant Research Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Quant-Research-Internship_R3691)
   <sub>London, UK · score 17 · vue le 2026-09-14</sub>
@@ -80,7 +80,7 @@ _Mis a jour le 2026-12-29_
 - `GEN-28b06312` **Geneva Trading** — [Graduate Junior Discretionary Trader - Dublin](https://job-boards.greenhouse.io/genevatrading/jobs/5235738007)
   <sub>Dublin Ireland Office · score -1 · vue le 2026-09-14 · **disparue le 2026-12-29**</sub>
 
-## 🔴 Mort (refus, offre fermee) (762)
+## 🔴 Mort (refus, offre fermee) (763)
 
 - `JUM-025cd239` **Jump Trading** — [Campus Quantitative Researcher (M1/M2 Intern)](https://www.jumptrading.com/hr/job?gh_jid=8059384)
   <sub>London; Paris · score 25 · vue le 2026-09-14 · **disparue le 2026-12-29**</sub>
@@ -1486,6 +1486,8 @@ _Mis a jour le 2026-12-29_
   <sub>Ireland · score 0 · vue le 2026-12-08 · **disparue le 2026-12-23**</sub>
 - `AWI-59edce1d` **Awin** — [Junior Information Security GRC Analyst - fixed-term (f/m/d)](https://job-boards.greenhouse.io/awin/jobs/7985465003)
   <sub>Berlin, Berlin, Germany; Warsaw, Masovian Voivodeship, Poland · score -1 · vue le 2026-09-14 · **disparue le 2026-09-15**</sub>
+- `CAP-078e42ad` **Capgemini** — [Graduate AI and Secure Technologies Engineer (2026 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4889141101)
+  <sub>United Kingdom · score -1 · vue le 2026-09-14 · **disparue le 2026-12-29**</sub>
 - `CEL-b811d759` **Celonis** — [Associate AI and Data Consultant - Galaxy Graduate Program](https://job-boards.greenhouse.io/celonis/jobs/8209081003?gh_jid=8209081003)
   <sub>Munich, Germany · score -1 · vue le 2026-11-19 · **disparue le 2026-12-04**</sub>
 - `CLE-946af9ff` **ClearScore Technology Limited** — [Graduate Software Engineer](https://job-boards.eu.greenhouse.io/clearscoretechnologylimited/jobs/4974869101)
