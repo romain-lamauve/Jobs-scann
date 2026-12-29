@@ -2,12 +2,16 @@
 
 _Mis a jour le 2026-12-29_
 
-🟢 0 | 🔵 0 | ⚪ 54 | 🟣 9 | 🔴 769 | ⚫ 16
+🟢 0 | 🔵 0 | ⚪ 62 | 🟣 9 | 🔴 762 | ⚫ 16
 
-## ⚪ A traiter (22) — 32 autres sous le seuil de score 5
+## ⚪ A traiter (26) — 36 autres sous le seuil de score 5
 
+- `GRE-41d843b8` **G-Research** — [Quant Research Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Quant-Research-Internship_R3691)
+  <sub>London, UK · score 17 · vue le 2026-09-14</sub>
 - `ALI-b600690a` **AlixPartners** — [AI & Data – Intern](https://www.alixpartners.com/careers/7537505003?gh_jid=7537505003)
   <sub>Paris · score 9 · vue le 2026-10-08</sub>
+- `GRE-5d3906d6` **G-Research** — [Machine Learning Research Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Research-Internship_R3682)
+  <sub>London, UK · score 9 · vue le 2026-09-14</sub>
 - `DRW-b9ac8f17` **DRW** — [Quantitative Trading Analyst Intern](https://job-boards.greenhouse.io/drweng/jobs/7957243)
   <sub>London · score 8 · vue le 2026-09-14</sub>
 - `CAP-17455b47` **Capgemini** — [AI Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995820101)
@@ -26,6 +30,8 @@ _Mis a jour le 2026-12-29_
   <sub>France, Paris · score 7 · vue le 2026-10-08</sub>
 - `FIG-9e8d3f0b` **Figma** — [Software Engineer Intern (London, United Kingdom) (Summer 2027)](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004)
   <sub>London, England · score 7 · vue le 2026-09-14</sub>
+- `GRE-57c05182` **G-Research** — [Machine Learning Engineer Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Engineer-Intern_R3773)
+  <sub>London, UK · score 6 · vue le 2026-10-07</sub>
 - `CAP-1cceecb1` **Capgemini** — [Cloud Software Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4988184101)
   <sub>United Kingdom · score 5 · vue le 2026-10-01</sub>
 - `CAP-e32a4314` **Capgemini** — [Electronics Engineering Internship - Summer Placement (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989398101)
@@ -50,6 +56,8 @@ _Mis a jour le 2026-12-29_
   <sub>United Kingdom · score 5 · vue le 2026-11-02</sub>
 - `DRO-fd5476b9` **Dropbox** — [Global Collections Analyst Intern (Summer 2027)](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857)
   <sub>Remote - Ireland · score 5 · vue le 2026-12-22</sub>
+- `GRE-5607ed1c` **G-Research** — [Data Science Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Data-Science-Internship_R3679)
+  <sub>London, UK · score 5 · vue le 2026-09-14</sub>
 
 ## 🟣 CDI / sortie 2027 (hors stage) (9)
 
@@ -72,7 +80,7 @@ _Mis a jour le 2026-12-29_
 - `GEN-28b06312` **Geneva Trading** — [Graduate Junior Discretionary Trader - Dublin](https://job-boards.greenhouse.io/genevatrading/jobs/5235738007)
   <sub>Dublin Ireland Office · score -1 · vue le 2026-09-14 · **disparue le 2026-12-29**</sub>
 
-## 🔴 Mort (refus, offre fermee) (769)
+## 🔴 Mort (refus, offre fermee) (762)
 
 - `JUM-025cd239` **Jump Trading** — [Campus Quantitative Researcher (M1/M2 Intern)](https://www.jumptrading.com/hr/job?gh_jid=8059384)
   <sub>London; Paris · score 25 · vue le 2026-09-14 · **disparue le 2026-12-29**</sub>
@@ -126,8 +134,6 @@ _Mis a jour le 2026-12-29_
   <sub>Dublin, Ireland · score 20 · vue le 2026-09-14 · **disparue le 2026-12-08**</sub>
 - `DRW-060ce07d` **DRW** — [Quantitative Research Intern](https://job-boards.greenhouse.io/drweng/jobs/7957756)
   <sub>London · score 17 · vue le 2026-09-14</sub>
-- `GRE-41d843b8` **G-Research** — [Quant Research Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Quant-Research-Internship_R3691)
-  <sub>London, UK · score 17 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
 - `GSA-682a4dd5` **GSA Capital** — [Quantitative Researcher - Intern](https://job-boards.greenhouse.io/gsacapital/jobs/8570661002)
   <sub>London, New York · score 17 · vue le 2026-09-14 · **disparue le 2026-12-29**</sub>
 - `JUM-0a9dc47b` **Jump Trading** — [Campus Quantitative Researcher (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8010307)
@@ -396,8 +402,6 @@ _Mis a jour le 2026-12-29_
   <sub>Berlin, Germany; Grenoble, France · score 9 · vue le 2026-09-14 · **disparue le 2026-09-21**</sub>
 - `EUR-82707ff0` **Euronext** — [AI Engineering Intern](https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/AI-Engineering-Intern_R28219)
   <sub>Paris · score 9 · vue le 2026-09-14 · **disparue le 2026-10-06**</sub>
-- `GRE-5d3906d6` **G-Research** — [Machine Learning Research Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Research-Internship_R3682)
-  <sub>London, UK · score 9 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
 - `GRA-506dbff9` **Graphcore** — [AI Technology PhD Research Internship](https://job-boards.greenhouse.io/graphcore/jobs/8894738002)
   <sub>Bristol, UK; Cambridge, UK; London, UK · score 9 · vue le 2026-10-20 · **disparue le 2026-12-29**</sub>
 - `JPM-7934f0be` **JPMorgan Chase** — [2027 Machine Learning Center of Excellence (NLP) - Internship](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806793)
@@ -900,8 +904,6 @@ _Mis a jour le 2026-12-29_
   <sub>London · score 6 · vue le 2026-09-14 · **disparue le 2026-12-29**</sub>
 - `GRE-6c4e123e` **G-Research** — [Machine Learning Engineer Intern](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Engineer-Intern_R3773)
   <sub>London, UK · score 6 · vue le 2026-10-06 · **disparue le 2026-10-08**</sub>
-- `GRE-57c05182` **G-Research** — [Machine Learning Engineer Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Engineer-Intern_R3773)
-  <sub>London, UK · score 6 · vue le 2026-10-07 · **disparue le 2026-12-03**</sub>
 - `RED-8e1e5644` **Red Hat** — [Software Engineering Intern - OpenShift AI (Dublin office, Ireland)](https://redhat.wd5.myworkdayjobs.com/jobs/job/Dublin---MSO/Software-Engineering-Intern---OpenShift-AI--Dublin-office--Ireland-_R-059198)
   <sub>Dublin - MSO · score 6 · vue le 2026-09-14 · **disparue le 2026-09-28**</sub>
 - `SQU-bc544e41` **Squarepoint Capital** — [Junior Quant Developer](https://www.squarepoint-capital.com/open-opportunities?id=6034466&gh_jid=6034466)
@@ -978,8 +980,6 @@ _Mis a jour le 2026-12-29_
   <sub>Montrouge · score 5 · vue le 2026-09-21 · **disparue le 2026-09-21**</sub>
 - `EQT-a0292432` **EQT Group** — [Summer Analyst Programme 2027 – EQT Real Estate](https://job-boards.eu.greenhouse.io/eqtpartners/jobs/5019561101)
   <sub>London, England, United Kingdom · score 5 · vue le 2026-10-28 · **disparue le 2026-11-09**</sub>
-- `GRE-5607ed1c` **G-Research** — [Data Science Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Data-Science-Internship_R3679)
-  <sub>London, UK · score 5 · vue le 2026-09-14 · **disparue le 2026-12-03**</sub>
 - `HEW-8d0db398` **Hewlett Packard Enterprise** — [HPE Labs - EMEA Research Lab Ph.D. Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Munich-Bavaria-Germany/HPE-Labs---EMEA-Research-Lab-PhD-Intern_1192380)
   <sub>Munich, Bavaria, Germany · score 5 · vue le 2026-09-28 · **disparue le 2026-10-01**</sub>
 - `HIT-28f47b8f` **Hitachi** — [Internship in Foundation Models and Optimization for Power Grids 80 - 100% (f/m/d)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-Foundation-Models-and-Optimization-for-Power-Grids-80---100---f-m-d-_R0145074)
@@ -1076,10 +1076,6 @@ _Mis a jour le 2026-12-29_
   <sub>Amsterdam · score 4 · vue le 2026-10-07 · **disparue le 2026-12-18**</sub>
 - `GRE-75d74306` **G-Research** — [Software Engineering Intern](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Software-Engineering-Intern_R3746)
   <sub>London, UK · score 4 · vue le 2026-09-21 · **disparue le 2026-09-22**</sub>
-- `GRE-2433de4a` **G-Research** — [Software Engineering Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Software-Engineering-Intern_R3746)
-  <sub>London, UK · score 4 · vue le 2026-09-22 · **disparue le 2026-12-03**</sub>
-- `GRE-9ceb242d` **G-Research** — [Infrastructure Software Engineering Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883)
-  <sub>London, UK · score 4 · vue le 2026-11-24 · **disparue le 2026-12-03**</sub>
 - `GSA-99314b68` **GSA Capital** — [Software Developer - Intern](https://job-boards.greenhouse.io/gsacapital/jobs/8570668002)
   <sub>London · score 4 · vue le 2026-09-14 · **disparue le 2026-12-29**</sub>
 - `GAR-41b7b59d` **Garda Capital Partners** — [Business Analyst Intern](https://job-boards.greenhouse.io/gardacp/jobs/6180020004)
@@ -1404,8 +1400,6 @@ _Mis a jour le 2026-12-29_
   <sub>Paris · score 1 · vue le 2026-09-14 · **disparue le 2026-09-16**</sub>
 - `ENG-57102ebe` **Engelhart** — [Compliance Analyst Intern (sandwich placement year)](https://job-boards.greenhouse.io/engelhart/jobs/8429175)
   <sub>London, United Kingdom · score 1 · vue le 2026-12-02 · **disparue le 2026-12-08**</sub>
-- `GRE-97da70db` **G-Research** — [Graduate Machine Learning Engineer](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Graduate-Machine-Learning-Engineer_R3760)
-  <sub>London, UK · score 1 · vue le 2026-10-05 · **disparue le 2026-12-03**</sub>
 - `VER-c6841818` **Verkada** — [Technical Support Engineer - Industrial Placement 2027 (12-months)](https://job-boards.greenhouse.io/verkada/jobs/5162206007)
   <sub>London · score 1 · vue le 2026-09-14 · **disparue le 2026-12-17**</sub>
 - `ACC-cf9084ea` **Accenture** — [Junior Analyst in Automotive team](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Junior-Analyst-in-Automotive-team_R00364340)
