@@ -1,10 +1,10 @@
 # Offres pertinentes
 
-_Mis a jour le 2026-12-30_
+_Mis a jour le 2026-12-31_
 
-🟢 0 | 🔵 0 | ⚪ 51 | 🟣 9 | 🔴 773 | ⚫ 16
+🟢 0 | 🔵 0 | ⚪ 50 | 🟣 9 | 🔴 774 | ⚫ 16
 
-## ⚪ A traiter (21) — 30 autres sous le seuil de score 5
+## ⚪ A traiter (21) — 29 autres sous le seuil de score 5
 
 - `ALI-b600690a` **AlixPartners** — [AI & Data – Intern](https://www.alixpartners.com/careers/7537505003?gh_jid=7537505003)
   <sub>Paris · score 9 · vue le 2026-10-08</sub>
@@ -70,7 +70,7 @@ _Mis a jour le 2026-12-30_
 - `GEN-28b06312` **Geneva Trading** — [Graduate Junior Discretionary Trader - Dublin](https://job-boards.greenhouse.io/genevatrading/jobs/5235738007)
   <sub>Dublin Ireland Office · score -1 · vue le 2026-09-14 · **disparue le 2026-12-29**</sub>
 
-## 🔴 Mort (refus, offre fermee) (773)
+## 🔴 Mort (refus, offre fermee) (774)
 
 - `JUM-025cd239` **Jump Trading** — [Campus Quantitative Researcher (M1/M2 Intern)](https://www.jumptrading.com/hr/job?gh_jid=8059384)
   <sub>London; Paris · score 25 · vue le 2026-09-14 · **disparue le 2026-12-29**</sub>
@@ -87,7 +87,7 @@ _Mis a jour le 2026-12-30_
 - `MAN-f36deb10` **Man Group** — [2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101)
   <sub>London · score 23 · vue le 2026-12-21 · **disparue le 2026-12-23**</sub>
 - `WOR-e4daaf3d` **WorldQuant** — [Quantitative Research Internship 2027](https://job-boards.greenhouse.io/worldquant/jobs/4393652006)
-  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 113 j** · **disparue le 2026-09-24**</sub>
+  <sub>Paris · score 23 · vue le 2026-09-14 · **postule il y a 114 j** · **disparue le 2026-09-24**</sub>
 - `POI-f72c7330` **Point72** — [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002)
   <sub>London, Paris, Hong Kong, Tokyo · score 22 · vue le 2026-09-14 · **disparue le 2026-12-22**</sub>
 - `SQU-3e49c19b` **Squarepoint Capital** — [Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853)
@@ -1056,6 +1056,8 @@ _Mis a jour le 2026-12-30_
   <sub>Montrouge · score 4 · vue le 2026-12-11 · **disparue le 2026-12-16**</sub>
 - `DEP-82e8418d` **DEPT®** — [Intern Backend Developer](https://job-boards.greenhouse.io/dept/jobs/8364817)
   <sub>Amsterdam, Rotterdam · score 4 · vue le 2026-11-10 · **disparue le 2026-12-25**</sub>
+- `DVT-88e5d214` **DV Trading** — [Security Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/dvtrading/jobs/4736603005)
+  <sub>London · score 4 · vue le 2026-09-22 · **disparue le 2026-12-31**</sub>
 - `DIA-29161074` **Dialectic** — [Data / ML / AI Intern](https://job-boards.eu.greenhouse.io/dialecticch/jobs/4672644101)
   <sub>Zug, Switzerland · score 4 · vue le 2026-09-14 · **disparue le 2026-09-23**</sub>
 - `ENG-62befd2c` **Engelhart** — [Renewables Origination Analytics Internship Program](https://job-boards.greenhouse.io/engelhart/jobs/8195174)
